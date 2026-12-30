@@ -16566,6 +16566,387 @@ window.APP_VOCAB = [
       }
     ]
   }
+,
+  {
+    "id": "B1-001",
+    "level": "B1",
+    "topic": "Chủ đề 20: Công việc & Kỹ năng (B1)",
+    "zh": "效率",
+    "py": "xiàolǜ",
+    "pos": "N",
+    "vi": "Hiệu suất / Hiệu quả",
+    "lesson": "ZH-L40",
+    "lessonNum": 40,
+    "exZh": "使用新方法後，我們的工作效率提高了很多。",
+    "exPy": "Shǐyòng xīn fāngfǎ hòu, wǒmen de gōngzuò xiàolǜ tígāo le hěn duō.",
+    "chunks": [
+      "使用新方法後，",
+      "我們的工作效率",
+      "提高了很多。"
+    ],
+    "exVi": "Sau khi dùng phương pháp mới, hiệu suất làm việc của chúng tôi tăng lên rất nhiều."
+  },
+  {
+    "id": "B1-002",
+    "level": "B1",
+    "topic": "Chủ đề 20: Công việc & Kỹ năng (B1)",
+    "zh": "負責",
+    "py": "fùzé",
+    "pos": "V/Adj",
+    "vi": "Phụ trách / Có trách nhiệm",
+    "lesson": "ZH-L40",
+    "lessonNum": 40,
+    "exZh": "這個專案由我來負責跟進。",
+    "exPy": "Zhège zhuānàn yóu wǒ lái fùzé gēnjìn.",
+    "chunks": [
+      "這個專案",
+      "由我來",
+      "負責跟進。"
+    ],
+    "exVi": "Dự án này do tôi phụ trách theo sát."
+  },
+  {
+    "id": "B1-003",
+    "level": "B1",
+    "topic": "Chủ đề 20: Công việc & Kỹ năng (B1)",
+    "zh": "建議",
+    "py": "jiànyì",
+    "pos": "V/N",
+    "vi": "Đề xuất / Góp ý / Lời khuyên",
+    "lesson": "ZH-L40",
+    "lessonNum": 40,
+    "exZh": "感謝你提出這麼寶貴的建議。",
+    "exPy": "Gǎnxiè nǐ tíchū zhème bǎoguì de jiànyì.",
+    "chunks": [
+      "感謝你",
+      "提出這麼寶貴的",
+      "建議。"
+    ],
+    "exVi": "Cảm ơn bạn đã đưa ra lời khuyên quý báu như vậy."
+  },
+  {
+    "id": "B1-004",
+    "level": "B1",
+    "topic": "Chủ đề 20: Công việc & Kỹ năng (B1)",
+    "zh": "解決",
+    "py": "jiějué",
+    "pos": "V",
+    "vi": "Giải quyết",
+    "lesson": "ZH-L40",
+    "lessonNum": 40,
+    "exZh": "我們必須盡快解決這個技術問題。",
+    "exPy": "Wǒmen bìxū jǐnkuài jiějué zhège jìshù wèntí.",
+    "chunks": [
+      "我們必須",
+      "盡快解決",
+      "這個技術問題。"
+    ],
+    "exVi": "Chúng ta phải nhanh chóng giải quyết vấn đề kỹ thuật này."
+  },
+  {
+    "id": "B1-005",
+    "level": "B1",
+    "topic": "Chủ đề 20: Công việc & Kỹ năng (B1)",
+    "zh": "經驗",
+    "py": "jīngyàn",
+    "pos": "N",
+    "vi": "Kinh nghiệm",
+    "lesson": "ZH-L40",
+    "lessonNum": 40,
+    "exZh": "他在這個領域擁有超過十年的經驗。",
+    "exPy": "Tā zài zhège lǐngyù yōngyǒu chāoguò shí nián de jīngyàn.",
+    "chunks": [
+      "他在這個領域",
+      "擁有超過十年的",
+      "經驗。"
+    ],
+    "exVi": "Anh ấy có hơn mười năm kinh nghiệm trong lĩnh vực này."
+  },
+  {
+    "id": "B1-006",
+    "level": "B1",
+    "topic": "Chủ đề 20: Công việc & Kỹ năng (B1)",
+    "zh": "壓力",
+    "py": "yālì",
+    "pos": "N",
+    "vi": "Áp lực",
+    "lesson": "ZH-L40",
+    "lessonNum": 40,
+    "exZh": "適當的運動可以幫助減輕工作壓力。",
+    "exPy": "Shìdàng de yùndòng kěyǐ bāngzhù jiǎnqīng gōngzuò yālì.",
+    "chunks": [
+      "適當的運動",
+      "可以幫助減輕",
+      "工作壓力。"
+    ],
+    "exVi": "Vận động hợp lý có thể giúp giảm bớt áp lực công việc."
+  },
+  {
+    "id": "B1-007",
+    "level": "B1",
+    "topic": "Chủ đề 20: Công việc & Kỹ năng (B1)",
+    "zh": "溝通",
+    "py": "gōutōng",
+    "pos": "V/N",
+    "vi": "Giao tiếp / Trao đổi",
+    "lesson": "ZH-L40",
+    "lessonNum": 40,
+    "exZh": "團隊合作最重要的是保持良好的溝通。",
+    "exPy": "Tuánduì hézuò zuì zhòngyào de shì bǎochí liánghǎo de gōutōng.",
+    "chunks": [
+      "團隊合作",
+      "最重要的是保持",
+      "良好的溝通。"
+    ],
+    "exVi": "Điều quan trọng nhất trong làm việc nhóm là duy trì giao tiếp tốt."
+  },
+  {
+    "id": "B1-008",
+    "level": "B1",
+    "topic": "Chủ đề 20: Công việc & Kỹ năng (B1)",
+    "zh": "安排",
+    "py": "ānpái",
+    "pos": "V/N",
+    "vi": "Sắp xếp / Bố trí",
+    "lesson": "ZH-L40",
+    "lessonNum": 40,
+    "exZh": "請你幫我安排明天下午的會議時間。",
+    "exPy": "Qǐng nǐ bāng wǒ ānpái míngtiān xiàwǔ de huìyì shíjiān.",
+    "chunks": [
+      "請你幫我",
+      "安排明天下午的",
+      "會議時間。"
+    ],
+    "exVi": "Làm ơn giúp tôi sắp xếp thời gian cuộc họp chiều mai."
+  },
+  {
+    "id": "B1-009",
+    "level": "B1",
+    "topic": "Chủ đề 20: Công việc & Kỹ năng (B1)",
+    "zh": "堅持",
+    "py": "jiānchí",
+    "pos": "V",
+    "vi": "Kiên trì",
+    "lesson": "ZH-L40",
+    "lessonNum": 40,
+    "exZh": "只要每天堅持練習，語言能力一定會進步。",
+    "exPy": "Zhǐyào měitiān jiānchí liànxí, yǔyán nénglì yídìng huì jìnbù.",
+    "chunks": [
+      "只要每天堅持練習，",
+      "語言能力",
+      "一定會進步。"
+    ],
+    "exVi": "Chỉ cần mỗi ngày kiên trì luyện tập, năng lực ngôn ngữ nhất định sẽ tiến bộ."
+  },
+  {
+    "id": "B1-010",
+    "level": "B1",
+    "topic": "Chủ đề 20: Công việc & Kỹ năng (B1)",
+    "zh": "適合",
+    "py": "shìhé",
+    "pos": "V",
+    "vi": "Phù hợp / Thích hợp",
+    "lesson": "ZH-L40",
+    "lessonNum": 40,
+    "exZh": "這種學習方式非常適合初學者。",
+    "exPy": "Zhè zhǒng xuéxí fāngshì fēicháng shìhé chūxuézhě.",
+    "chunks": [
+      "這種學習方式",
+      "非常適合",
+      "初學者。"
+    ],
+    "exVi": "Phương pháp học này rất phù hợp với người mới bắt đầu."
+  },
+  {
+    "id": "B2-001",
+    "level": "B2",
+    "topic": "Chủ đề 21: Xã hội, Công nghệ & Tư duy (B2)",
+    "zh": "趨勢",
+    "py": "qūshì",
+    "pos": "N",
+    "vi": "Xu hướng",
+    "lesson": "ZH-L41",
+    "lessonNum": 41,
+    "exZh": "遠距辦公已經成為全球職場的新趨勢。",
+    "exPy": "Yuǎnjù bàngōng yǐjīng chéngwéi quánqiú zhíchǎng de xīn qūshì.",
+    "chunks": [
+      "遠距辦公",
+      "已經成為全球職場的",
+      "新趨勢。"
+    ],
+    "exVi": "Làm việc từ xa đã trở thành xu hướng mới của môi trường làm việc toàn cầu."
+  },
+  {
+    "id": "B2-002",
+    "level": "B2",
+    "topic": "Chủ đề 21: Xã hội, Công nghệ & Tư duy (B2)",
+    "zh": "影響",
+    "py": "yǐngxiǎng",
+    "pos": "V/N",
+    "vi": "Ảnh hưởng",
+    "lesson": "ZH-L41",
+    "lessonNum": 41,
+    "exZh": "人工智慧正在深刻地影響我們的生活方式。",
+    "exPy": "Réngōng zhìhuì zhèngzài shēnkè de yǐngxiǎng wǒmen de shēnghuó fāngshì.",
+    "chunks": [
+      "人工智慧",
+      "正在深刻地影響",
+      "我們的生活方式。"
+    ],
+    "exVi": "Trí tuệ nhân tạo đang ảnh hưởng sâu sắc đến lối sống của chúng ta."
+  },
+  {
+    "id": "B2-003",
+    "level": "B2",
+    "topic": "Chủ đề 21: Xã hội, Công nghệ & Tư duy (B2)",
+    "zh": "分析",
+    "py": "fēnxī",
+    "pos": "V/N",
+    "vi": "Phân tích",
+    "lesson": "ZH-L41",
+    "lessonNum": 41,
+    "exZh": "我們需要仔細分析市場數據再做決定。",
+    "exPy": "Wǒmen xūyào zǐxì fēnxī shìchǎng shùjù zài zuò juédìng.",
+    "chunks": [
+      "我們需要",
+      "仔細分析市場數據",
+      "再做決定。"
+    ],
+    "exVi": "Chúng ta cần phân tích kỹ dữ liệu thị trường rồi mới đưa ra quyết định."
+  },
+  {
+    "id": "B2-004",
+    "level": "B2",
+    "topic": "Chủ đề 21: Xã hội, Công nghệ & Tư duy (B2)",
+    "zh": "環保",
+    "py": "huánbǎo",
+    "pos": "N/Adj",
+    "vi": "Bảo vệ môi trường / Thân thiện môi trường",
+    "lesson": "ZH-L41",
+    "lessonNum": 41,
+    "exZh": "自備環保杯買咖啡已經成為日常習慣。",
+    "exPy": "Zìbèi huánbǎobēi mǎi kāfēi yǐjīng chéngwéi rìcháng xíguàn.",
+    "chunks": [
+      "自備環保杯",
+      "買咖啡已經成為",
+      "日常習慣。"
+    ],
+    "exVi": "Tự mang cốc thân thiện môi trường đi mua cà phê đã thành thói quen hằng ngày."
+  },
+  {
+    "id": "B2-005",
+    "level": "B2",
+    "topic": "Chủ đề 21: Xã hội, Công nghệ & Tư duy (B2)",
+    "zh": "培養",
+    "py": "péiyǎng",
+    "pos": "V",
+    "vi": "Bồi dưỡng / Nuôi dưỡng / Rèn luyện",
+    "lesson": "ZH-L41",
+    "lessonNum": 41,
+    "exZh": "閱讀能幫助我們培養獨立思考的能力。",
+    "exPy": "Yuèdú néng bāngzhù wǒmen péiyǎng dúlì sīkǎo de nénglì.",
+    "chunks": [
+      "閱讀能幫助我們",
+      "培養獨立思考的",
+      "能力。"
+    ],
+    "exVi": "Đọc sách có thể giúp chúng ta rèn luyện khả năng tư duy độc lập."
+  },
+  {
+    "id": "B2-006",
+    "level": "B2",
+    "topic": "Chủ đề 21: Xã hội, Công nghệ & Tư duy (B2)",
+    "zh": "平衡",
+    "py": "pínghéng",
+    "pos": "N/V/Adj",
+    "vi": "Cân bằng",
+    "lesson": "ZH-L41",
+    "lessonNum": 41,
+    "exZh": "現代人都在尋找工作與生活之間的平衡。",
+    "exPy": "Xiàndàirén dōu zài xúnzhǎo gōngzuò yǔ shēnghuó zhījiān de pínghéng.",
+    "chunks": [
+      "現代人都在尋找",
+      "工作與生活之間的",
+      "平衡。"
+    ],
+    "exVi": "Người hiện đại đều đang tìm kiếm sự cân bằng giữa công việc và cuộc sống."
+  },
+  {
+    "id": "B2-007",
+    "level": "B2",
+    "topic": "Chủ đề 21: Xã hội, Công nghệ & Tư duy (B2)",
+    "zh": "挑戰",
+    "py": "tiǎozhàn",
+    "pos": "N/V",
+    "vi": "Thử thách / Thách thức",
+    "lesson": "ZH-L41",
+    "lessonNum": 41,
+    "exZh": "面對新的挑戰時，保持冷靜非常重要。",
+    "exPy": "Miànduì xīn de tiǎozhàn shí, bǎochí lěngjìng fēicháng zhòngyào.",
+    "chunks": [
+      "面對新的挑戰時，",
+      "保持冷靜",
+      "非常重要。"
+    ],
+    "exVi": "Khi đối mặt với thử thách mới, việc giữ bình tĩnh là rất quan trọng."
+  },
+  {
+    "id": "B2-008",
+    "level": "B2",
+    "topic": "Chủ đề 21: Xã hội, Công nghệ & Tư duy (B2)",
+    "zh": "觀點",
+    "py": "guāndiǎn",
+    "pos": "N",
+    "vi": "Quan điểm",
+    "lesson": "ZH-L41",
+    "lessonNum": 41,
+    "exZh": "每個人對這件事都有不同的觀點。",
+    "exPy": "Měi ge rén duì zhè jiàn shì dōu yǒu bùtóng de guāndiǎn.",
+    "chunks": [
+      "每個人對這件事",
+      "都有不同的",
+      "觀點。"
+    ],
+    "exVi": "Mỗi người đều có quan điểm khác nhau về việc này."
+  },
+  {
+    "id": "B2-009",
+    "level": "B2",
+    "topic": "Chủ đề 21: Xã hội, Công nghệ & Tư duy (B2)",
+    "zh": "珍惜",
+    "py": "zhēnxī",
+    "pos": "V",
+    "vi": "Trân trọng / Quý trọng",
+    "lesson": "ZH-L41",
+    "lessonNum": 41,
+    "exZh": "我們應該珍惜與家人相處的每一刻。",
+    "exPy": "Wǒmen yīnggāi zhēnxī yǔ jiārén xiāngchǔ de měi yí kè.",
+    "chunks": [
+      "我們應該珍惜",
+      "與家人相處的",
+      "每一刻。"
+    ],
+    "exVi": "Chúng ta nên trân trọng từng khoảnh khắc ở bên gia đình."
+  },
+  {
+    "id": "B2-010",
+    "level": "B2",
+    "topic": "Chủ đề 21: Xã hội, Công nghệ & Tư duy (B2)",
+    "zh": "突破",
+    "py": "tūpò",
+    "pos": "V/N",
+    "vi": "Đột phá / Vượt qua giới hạn",
+    "lesson": "ZH-L41",
+    "lessonNum": 41,
+    "exZh": "這項研究在醫學上取得了重大的突破。",
+    "exPy": "Zhè xiàng yánjiū zài yīxué shàng qǔdé le zhòngdà de tūpò.",
+    "chunks": [
+      "這項研究在醫學上",
+      "取得了重大的",
+      "突破。"
+    ],
+    "exVi": "Nghiên cứu này đã đạt được bước đột phá lớn trong y học."
+  }
 ];
 window.APP_GRAMMAR = [
   {

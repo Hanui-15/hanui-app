@@ -318,5 +318,731 @@ window.APP_ZH_READING = [
         answer: 0
       }
     ]
+  },
+  {
+    "id": "RD-ZH-07",
+    "level": "A2",
+    "type": "comprehension",
+    "title": "Du lịch Đài Bắc cuối tuần (週末的台北旅行)",
+    "passageZh": "上個週末，我和幾個朋友坐高鐵去台北玩了兩天。第一天早上我們先去故宮博物院看展覽，下午去淡水老街散步，還喝了有名的珍珠奶茶。晚上我們去逛夜市，吃了蚵仔煎和臭豆腐，雖然人很多，但是非常熱鬧。第二天下午我們坐車回高雄，大家都覺得這次旅行既放鬆又充實。",
+    "passagePy": "Shàng ge zhōumò, wǒ hé jǐ ge péngyou zuò gāotiě qù Táiběi wán le liǎng tiān. Dì-yī tiān zǎoshang wǒmen xiān qù Gùgōng Bówùyuàn kàn zhǎnlǎn, xiàwǔ qù Dànshuǐ lǎojiē sànbù, hái hē le yǒumíng de zhēnzhū nǎichá. Wǎnshang wǒmen qù guàng yèshì, chī le ézǎijiān hé chòudòufu, suīrán rén hěn duō, dànshì fēicháng rènào. Dì-èr tiān xiàwǔ wǒmen zuòchē huí Gāoxióng, dàjiā dōu juéde zhè cì lǚxíng jì fàngsōng yòu chōngshí.",
+    "passageVi": "Cuối tuần trước, tôi và vài người bạn đi tàu cao tốc lên Đài Bắc chơi hai ngày. Sáng ngày đầu tiên chúng tôi đến Bảo tàng Cố Cung xem triển lãm, buổi chiều đi dạo phố cổ Đạm Thủy, còn uống trà sữa trân châu nổi tiếng. Buổi tối chúng tôi đi dạo chợ đêm, ăn hàu chiên trứng và đậu hũ thối, tuy rất đông người nhưng vô cùng náo nhiệt. Chiều ngày thứ hai chúng tôi bắt xe về Cao Hùng, mọi người đều cảm thấy chuyến đi này vừa thư giãn vừa trọn vẹn.",
+    "vocabNotes": [
+      {
+        "zh": "高鐵",
+        "py": "gāotiě",
+        "vi": "tàu cao tốc"
+      },
+      {
+        "zh": "展覽",
+        "py": "zhǎnlǎn",
+        "vi": "triển lãm"
+      },
+      {
+        "zh": "散步",
+        "py": "sànbù",
+        "vi": "đi dạo"
+      },
+      {
+        "zh": "夜市",
+        "py": "yèshì",
+        "vi": "chợ đêm"
+      },
+      {
+        "zh": "熱鬧",
+        "py": "rènào",
+        "vi": "náo nhiệt"
+      },
+      {
+        "zh": "充實",
+        "py": "chōngshí",
+        "vi": "trọn vẹn / phong phú"
+      }
+    ],
+    "questions": [
+      {
+        "qZh": "他們是怎麼去台北的？",
+        "qPy": "Tāmen shì zěnme qù Táiběi de?",
+        "qVi": "Họ đã đi đến Đài Bắc bằng cách nào?",
+        "options": [
+          {
+            "zh": "開車",
+            "py": "kāichē",
+            "vi": "Lái ô tô"
+          },
+          {
+            "zh": "坐高鐵",
+            "py": "zuò gāotiě",
+            "vi": "Đi tàu cao tốc"
+          },
+          {
+            "zh": "坐飛機",
+            "py": "zuò fēijī",
+            "vi": "Đi máy bay"
+          },
+          {
+            "zh": "騎摩托車",
+            "py": "qí mótuōchē",
+            "vi": "Đi xe máy"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "qZh": "第一天下午他們去了哪裡？",
+        "qPy": "Dì-yī tiān xiàwǔ tāmen qù le nǎlǐ?",
+        "qVi": "Chiều ngày đầu tiên họ đã đi đâu?",
+        "options": [
+          {
+            "zh": "故宮博物院",
+            "py": "Gùgōng Bówùyuàn",
+            "vi": "Bảo tàng Cố Cung"
+          },
+          {
+            "zh": "高雄車站",
+            "py": "Gāoxióng Chēzhàn",
+            "vi": "Ga Cao Hùng"
+          },
+          {
+            "zh": "淡水老街",
+            "py": "Dànshuǐ lǎojiē",
+            "vi": "Phố cổ Đạm Thủy"
+          },
+          {
+            "zh": "台北101",
+            "py": "Táiběi 101",
+            "vi": "Tháp Đài Bắc 101"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "qZh": "關於這次旅行，大家的感覺怎麼樣？",
+        "qPy": "Guānyú zhè cì lǚxíng, dàjiā de gǎnjué zěnmeyàng?",
+        "qVi": "Mọi người cảm thấy thế nào về chuyến du lịch này?",
+        "options": [
+          {
+            "zh": "很無聊",
+            "py": "hěn wúliáo",
+            "vi": "Rất chán"
+          },
+          {
+            "zh": "太累了",
+            "py": "tài lèi le",
+            "vi": "Mệt quá"
+          },
+          {
+            "zh": "既放鬆又充實",
+            "py": "jì fàngsōng yòu chōngshí",
+            "vi": "Vừa thư giãn vừa trọn vẹn"
+          },
+          {
+            "zh": "東西太貴",
+            "py": "dōngxi tài guì",
+            "vi": "Đồ đạc quá đắt"
+          }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "RD-ZH-08",
+    "level": "B1",
+    "type": "comprehension",
+    "title": "Cách nâng cao hiệu suất làm việc (如何提高工作效率)",
+    "passageZh": "在現代職場中，很多人常常覺得時間不夠用，工作壓力也很大。其實，只要學會合理安排時間，就能提高工作效率。首先，每天早上列出最重要的三件事，並且優先完成它們。其次，工作時盡量減少看手機的次數，保持專注。最後，每工作一個小時可以休息五到十分鐘，這樣大腦才不會太疲勞。只要堅持這些習慣，工作品質一定會有所突破。",
+    "passagePy": "Zài xiàndài zhíchǎng zhōng, hěn duō rén chángcháng juéde shíjiān búgòu yòng, gōngzuò yālì yě hěn dà. Qíshí, zhǐyào xuéhuì hélǐ ānpái shíjiān, jiù néng tígāo gōngzuò xiàolǜ. Shǒuxiān, měitiān zǎoshang lièchū zuì zhòngyào de sān jiàn shì, bìngqiě yōuxiān wánchéng tāmen. Qícì, gōngzuò shí jǐnliàng jiǎnshǎo kàn shǒujī de cìshù, bǎochí zhuānzhù. Zuìhòu, měi gōngzuò yí ge xiǎoshí kěyǐ xiūxi wǔ dào shí fēnzhōng, zhèyàng dànǎo cái bú huì tài píláo. Zhǐyào jiānchí zhèxiē xíguàn, gōngzuò pǐnzhì yídìng huì yǒu suǒ tūpò.",
+    "passageVi": "Trong môi trường làm việc hiện đại, nhiều người thường cảm thấy không đủ thời gian và áp lực công việc rất lớn. Thực ra, chỉ cần học cách sắp xếp thời gian hợp lý là có thể nâng cao hiệu suất làm việc. Trước tiên, mỗi sáng hãy liệt kê ba việc quan trọng nhất và ưu tiên hoàn thành chúng. Tiếp theo, khi làm việc cố gắng giảm số lần xem điện thoại để giữ sự tập trung. Cuối cùng, cứ làm việc một tiếng có thể nghỉ 5 đến 10 phút để não bộ không quá mệt mỏi. Chỉ cần kiên trì những thói quen này, chất lượng công việc nhất định sẽ có sự đột phá.",
+    "vocabNotes": [
+      {
+        "zh": "職場",
+        "py": "zhíchǎng",
+        "vi": "môi trường công sở / nơi làm việc"
+      },
+      {
+        "zh": "效率",
+        "py": "xiàolǜ",
+        "vi": "hiệu suất"
+      },
+      {
+        "zh": "優先",
+        "py": "yōuxiān",
+        "vi": "ưu tiên"
+      },
+      {
+        "zh": "專注",
+        "py": "zhuānzhù",
+        "vi": "tập trung"
+      },
+      {
+        "zh": "疲勞",
+        "py": "píláo",
+        "vi": "mệt mỏi"
+      },
+      {
+        "zh": "突破",
+        "py": "tūpò",
+        "vi": "đột phá"
+      }
+    ],
+    "questions": [
+      {
+        "qZh": "這篇文章主要在討論什麼？",
+        "qPy": "Zhè piān wénzhāng zhǔyào zài tǎolùn shénme?",
+        "qVi": "Bài viết này chủ yếu thảo luận về điều gì?",
+        "options": [
+          {
+            "zh": "怎麼找新工作",
+            "py": "zěnme zhǎo xīn gōngzuò",
+            "vi": "Cách tìm việc mới"
+          },
+          {
+            "zh": "如何提高工作效率",
+            "py": "rúhé tígāo gōngzuò xiàolǜ",
+            "vi": "Cách nâng cao hiệu suất làm việc"
+          },
+          {
+            "zh": "為什麼大家喜歡看手機",
+            "py": "wèishénme dàjiā xǐhuan kàn shǒujī",
+            "vi": "Tại sao mọi người thích xem điện thoại"
+          },
+          {
+            "zh": "每天應該睡幾個小時",
+            "py": "měitiān yīnggāi shuì jǐ ge xiǎoshí",
+            "vi": "Mỗi ngày nên ngủ mấy tiếng"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "qZh": "工作時為什麼要減少看手機？",
+        "qPy": "Gōngzuò shí wèishénme yào jiǎnshǎo kàn shǒujī?",
+        "qVi": "Tại sao khi làm việc cần giảm xem điện thoại?",
+        "options": [
+          {
+            "zh": "為了省電",
+            "py": "wèile shěngdiàn",
+            "vi": "Để tiết kiệm pin"
+          },
+          {
+            "zh": "為了保護眼睛",
+            "py": "wèile bǎohù yǎnjīng",
+            "vi": "Để bảo vệ mắt"
+          },
+          {
+            "zh": "為了保持專注",
+            "py": "wèile bǎochí zhuānzhù",
+            "vi": "Để giữ sự tập trung"
+          },
+          {
+            "zh": "因為老闆不喜歡",
+            "py": "yīnwèi lǎobǎn bù xǐhuan",
+            "vi": "Vì sếp không thích"
+          }
+        ],
+        "answer": 2
+      },
+      {
+        "qZh": "作者建議每工作一小時應該怎麼做？",
+        "qPy": "Zuòzhě jiànyì měi gōngzuò yì xiǎoshí yīnggāi zěnme zuò?",
+        "qVi": "Tác giả khuyên mỗi giờ làm việc nên làm gì?",
+        "options": [
+          {
+            "zh": "喝一杯咖啡",
+            "py": "hē yì bēi kāfēi",
+            "vi": "Uống một ly cà phê"
+          },
+          {
+            "zh": "休息五到十分鐘",
+            "py": "xiūxi wǔ dào shí fēnzhōng",
+            "vi": "Nghỉ 5 đến 10 phút"
+          },
+          {
+            "zh": "跟同事聊天",
+            "py": "gēn tóngshì liáotiān",
+            "vi": "Nói chuyện với đồng nghiệp"
+          },
+          {
+            "zh": "重新列出計畫",
+            "py": "chóngxīn lièchū jìhuà",
+            "vi": "Lập lại kế hoạch"
+          }
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "RD-ZH-09",
+    "level": "B2",
+    "type": "comprehension",
+    "title": "Sống xanh và thói quen bảo vệ môi trường (綠色生活與環保習慣)",
+    "passageZh": "近年來，環保意識逐漸普及，越來越多人開始實踐「綠色生活」。例如，出門買飲料時自備環保杯，購物時攜帶重複使用的購物袋，減少一次性塑膠製品的浪費。此外，選擇搭乘捷運或公車等大眾運輸工具，不僅能減少碳排放，還能緩解城市交通擁擠的問題。雖然一個人的力量有限，但如果每個人都能從日常小事做起，對地球環境將會產生非常正面的影響。",
+    "passagePy": "Jìnnián lái, huánbǎo yìshí zhújiàn pǔjí, yuèláiyuè duō rén kāishǐ shíjiàn \"lǜsè shēnghuó\". Lìrú, chūmén mǎi yǐnliào shí zìbèi huánbǎobēi, gòuwù shí xiédài chóngfù shǐyòng de gòuwùdài, jiǎnshǎo yícìxìng sùjiāo zhìpǐn de làngfèi. Cǐwài, xuǎnzé dāchéng jiéyùn huò gōngchē děng dàzhòng yùnshū gōngjù, bùjǐn néng jiǎnshǎo tàn páifàng, hái néng huǎnjiě chéngshì jiāotōng yōngjǐ de wèntí. Suīrán yí ge rén de lìliàng yǒuxiàn, dàn rúguǒ měi ge rén dōu néng cóng rìcháng xiǎoshì zuòqǐ, duì dìqiú huánjìng jiāng huì chǎnshēng fēicháng zhèngmiàn de yǐngxiǎng.",
+    "passageVi": "Những năm gần đây, ý thức bảo vệ môi trường dần trở nên phổ biến, ngày càng nhiều người bắt đầu thực hành \"lối sống xanh\". Ví dụ, khi ra ngoài mua đồ uống thì tự mang theo cốc cá nhân, khi mua sắm mang theo túi tái sử dụng, giảm lãng phí các sản phẩm nhựa dùng một lần. Ngoài ra, lựa chọn đi tàu điện ngầm hoặc xe buýt và các phương tiện công cộng không chỉ giảm phát thải carbon mà còn giảm bớt vấn đề ùn tắc giao thông đô thị. Tuy sức lực của một người có hạn, nhưng nếu mỗi người đều bắt đầu từ những việc nhỏ hằng ngày, sẽ tạo ra ảnh hưởng rất tích cực đối với môi trường Trái Đất.",
+    "vocabNotes": [
+      {
+        "zh": "環保",
+        "py": "huánbǎo",
+        "vi": "bảo vệ môi trường"
+      },
+      {
+        "zh": "實踐",
+        "py": "shíjiàn",
+        "vi": "thực hành / thực tiễn"
+      },
+      {
+        "zh": "浪費",
+        "py": "làngfèi",
+        "vi": "lãng phí"
+      },
+      {
+        "zh": "大眾運輸",
+        "py": "dàzhòng yùnshū",
+        "vi": "giao thông công cộng"
+      },
+      {
+        "zh": "影響",
+        "py": "yǐngxiǎng",
+        "vi": "ảnh hưởng"
+      }
+    ],
+    "questions": [
+      {
+        "qZh": "下列哪一項是文中提到的「綠色生活」做法？",
+        "qPy": "Xiàliè nǎ yí xiàng shì wénzhōng tídào de \"lǜsè shēnghuó\" zuòfǎ?",
+        "qVi": "Điều nào sau đây là cách thực hành \"lối sống xanh\" được nhắc đến trong bài?",
+        "options": [
+          {
+            "zh": "每天買新衣服",
+            "py": "měitiān mǎi xīn yīfu",
+            "vi": "Mỗi ngày mua quần áo mới"
+          },
+          {
+            "zh": "自備環保杯買飲料",
+            "py": "zìbèi huánbǎobēi mǎi yǐnliào",
+            "vi": "Tự mang cốc cá nhân đi mua đồ uống"
+          },
+          {
+            "zh": "多用一次性塑膠袋",
+            "py": "duō yòng yícìxìng sùjiāodài",
+            "vi": "Dùng nhiều túi nhựa một lần"
+          },
+          {
+            "zh": "自己開車上班",
+            "py": "zìjǐ kāichē shàngbān",
+            "vi": "Tự lái ô tô đi làm"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "qZh": "搭乘大眾運輸工具除了減少碳排放，還有什麼好處？",
+        "qPy": "Dāchéng dàzhòng yùnshū gōngjù chúle jiǎnshǎo tàn páifàng, hái yǒu shénme hǎochu?",
+        "qVi": "Đi phương tiện công cộng ngoài giảm phát thải carbon còn có lợi ích gì?",
+        "options": [
+          {
+            "zh": "可以免費搭乘",
+            "py": "kěyǐ miǎnfèi dāchéng",
+            "vi": "Có thể đi miễn phí"
+          },
+          {
+            "zh": "緩解城市交通擁擠",
+            "py": "huǎnjiě chéngshì jiāotōng yōngjǐ",
+            "vi": "Giảm ùn tắc giao thông đô thị"
+          },
+          {
+            "zh": "一定比開車快",
+            "py": "yídìng bǐ kāichē kuài",
+            "vi": "Chắc chắn nhanh hơn lái xe"
+          },
+          {
+            "zh": "不用等車",
+            "py": "bú yòng děng chē",
+            "vi": "Không cần đợi xe"
+          }
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "RD-ZH-10",
+    "level": "A2",
+    "type": "cloze",
+    "title": "Đục lỗ 4: Đặt món ở nhà hàng (在餐廳點餐)",
+    "passageParts": [
+      "今天晚上我和同事一起去一家新開的台灣餐廳吃飯。服務員很親切，給我們 ",
+      {
+        "blank": 1
+      },
+      " 了菜單。我點了一碗牛肉麵和一盤燙青菜，我的同事點了滷肉飯。這裡的菜不僅好吃，而且 ",
+      {
+        "blank": 2
+      },
+      " 很合理。吃完飯後，我們用手機行動支付 ",
+      {
+        "blank": 3
+      },
+      "，非常方便。"
+    ],
+    "passageZhFull": "今天晚上我和同事一起去一家新開的台灣餐廳吃飯。服務員很親切，給我們介紹了菜單。我點了一碗牛肉麵和一盤燙青菜，我的同事點了滷肉飯。這裡的菜不僅好吃，而且價格很合理。吃完飯後，我們用手機行動支付結帳，非常方便。",
+    "passagePy": "Jīntiān wǎnshang wǒ hé tóngshì yìqǐ qù yì jiā xīn kāi de Táiwān cāntīng chīfàn. Fúwùyuán hěn qīnqiè, gěi wǒmen jièshào le càidān. Wǒ diǎn le yì wǎn niúròumiàn hé yì pán tàngqīngcài, wǒ de tóngshì diǎn le lǔròufàn. Zhèlǐ de cài bùjǐn hǎochī, érqiě jiàgé hěn hélǐ. Chīwán fàn hòu, wǒmen yòng shǒujī xíngdòng zhīfù jiézhàng, fēicháng fāngbiàn.",
+    "passageVi": "Tối nay tôi và đồng nghiệp cùng đi ăn ở một nhà hàng Đài Loan mới mở. Nhân viên phục vụ rất thân thiện, đã giới thiệu thực đơn cho chúng tôi. Tôi gọi một bát mì bò và một đĩa rau luộc, đồng nghiệp tôi gọi cơm thịt kho. Món ăn ở đây không chỉ ngon mà giá cả cũng rất hợp lý. Ăn xong, chúng tôi dùng thanh toán di động trên điện thoại để tính tiền, vô cùng tiện lợi.",
+    "vocabNotes": [
+      {
+        "zh": "親切",
+        "py": "qīnqiè",
+        "vi": "thân thiện / niềm nở"
+      },
+      {
+        "zh": "價格",
+        "py": "jiàgé",
+        "vi": "giá cả"
+      },
+      {
+        "zh": "合理",
+        "py": "hélǐ",
+        "vi": "hợp lý"
+      },
+      {
+        "zh": "結帳",
+        "py": "jiézhàng",
+        "vi": "tính tiền / thanh toán"
+      }
+    ],
+    "blanks": [
+      {
+        "num": 1,
+        "options": [
+          {
+            "zh": "介紹",
+            "py": "jièshào",
+            "vi": "giới thiệu"
+          },
+          {
+            "zh": "忘記",
+            "py": "wàngjì",
+            "vi": "quên"
+          },
+          {
+            "zh": "決定",
+            "py": "juédìng",
+            "vi": "quyết định"
+          },
+          {
+            "zh": "練習",
+            "py": "liànxí",
+            "vi": "luyện tập"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "num": 2,
+        "options": [
+          {
+            "zh": "顏色",
+            "py": "yánsè",
+            "vi": "màu sắc"
+          },
+          {
+            "zh": "價格",
+            "py": "jiàgé",
+            "vi": "giá cả"
+          },
+          {
+            "zh": "天氣",
+            "py": "tiānqì",
+            "vi": "thời tiết"
+          },
+          {
+            "zh": "時間",
+            "py": "shíjiān",
+            "vi": "thời gian"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "num": 3,
+        "options": [
+          {
+            "zh": "開會",
+            "py": "kāihuì",
+            "vi": "họp"
+          },
+          {
+            "zh": "睡覺",
+            "py": "shuìjiào",
+            "vi": "ngủ"
+          },
+          {
+            "zh": "結帳",
+            "py": "jiézhàng",
+            "vi": "tính tiền"
+          },
+          {
+            "zh": "複習",
+            "py": "fùxí",
+            "vi": "ôn tập"
+          }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "RD-ZH-11",
+    "level": "B1",
+    "type": "cloze",
+    "title": "Đục lỗ 5: Giao tiếp nơi công sở (辦公室的溝通技巧)",
+    "passageParts": [
+      "在公司裡，良好的 ",
+      {
+        "blank": 1
+      },
+      " 能力比單純的專業技術更重要。當團隊遇到困難時，大家應該互相討論，一起找出 ",
+      {
+        "blank": 2
+      },
+      " 問題的辦法，而不是互相責怪。如果同事對你的計畫提出不同的 ",
+      {
+        "blank": 3
+      },
+      "，先別急著反對，試著聽聽看對方的想法，也許會讓專案變得更完美。"
+    ],
+    "passageZhFull": "在公司裡，良好的溝通能力比單純的專業技術更重要。當團隊遇到困難時，大家應該互相討論，一起找出解決問題的辦法，而不是互相責怪。如果同事對你的計畫提出不同的建議，先別急著反對，試著聽聽看對方的想法，也許會讓專案變得更完美。",
+    "passagePy": "Zài gōngsī lǐ, liánghǎo de gōutōng nénglì bǐ dānchún de zhuānyè jìshù gèng zhòngyào. Dāng tuánduì yùdào kùnnan shí, dàjiā yīnggāi hùxiāng tǎolùn, yìqǐ zhǎochū jiějué wèntí de bànfǎ, ér búshì hùxiāng zéguài. Rúguǒ tóngshì duì nǐ de jìhuà tíchū bùtóng de jiànyì, xiān bié jí zhe fǎnduì, shì zhe tīngting kàn duìfāng de xiǎngfǎ, yěxǔ huì ràng zhuānàn biànde gèng wánměi.",
+    "passageVi": "Ở công ty, khả năng giao tiếp tốt còn quan trọng hơn kỹ năng chuyên môn đơn thuần. Khi cả nhóm gặp khó khăn, mọi người nên cùng nhau thảo luận, tìm ra cách giải quyết vấn đề chứ không phải trách móc lẫn nhau. Nếu đồng nghiệp đưa ra góp ý khác cho kế hoạch của bạn, đừng vội phản đối, hãy thử lắng nghe suy nghĩ của đối phương, biết đâu sẽ giúp dự án trở nên hoàn hảo hơn.",
+    "vocabNotes": [
+      {
+        "zh": "溝通",
+        "py": "gōutōng",
+        "vi": "giao tiếp"
+      },
+      {
+        "zh": "解決",
+        "py": "jiějué",
+        "vi": "giải quyết"
+      },
+      {
+        "zh": "建議",
+        "py": "jiànyì",
+        "vi": "góp ý / đề xuất"
+      },
+      {
+        "zh": "專案",
+        "py": "zhuānàn",
+        "vi": "dự án"
+      }
+    ],
+    "blanks": [
+      {
+        "num": 1,
+        "options": [
+          {
+            "zh": "溝通",
+            "py": "gōutōng",
+            "vi": "giao tiếp"
+          },
+          {
+            "zh": "運動",
+            "py": "yùndòng",
+            "vi": "vận động"
+          },
+          {
+            "zh": "旅遊",
+            "py": "lǚyóu",
+            "vi": "du lịch"
+          },
+          {
+            "zh": "購物",
+            "py": "gòuwù",
+            "vi": "mua sắm"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "num": 2,
+        "options": [
+          {
+            "zh": "增加",
+            "py": "zēngjiā",
+            "vi": "tăng thêm"
+          },
+          {
+            "zh": "解決",
+            "py": "jiějué",
+            "vi": "giải quyết"
+          },
+          {
+            "zh": "放棄",
+            "py": "fàngqì",
+            "vi": "từ bỏ"
+          },
+          {
+            "zh": "擔心",
+            "py": "dānxīn",
+            "vi": "lo lắng"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "num": 3,
+        "options": [
+          {
+            "zh": "禮物",
+            "py": "lǐwù",
+            "vi": "quà tặng"
+          },
+          {
+            "zh": "新聞",
+            "py": "xīnwén",
+            "vi": "tin tức"
+          },
+          {
+            "zh": "建議",
+            "py": "jiànyì",
+            "vi": "góp ý"
+          },
+          {
+            "zh": "成績",
+            "py": "chéngjī",
+            "vi": "thành tích"
+          }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "RD-ZH-12",
+    "level": "B2",
+    "type": "cloze",
+    "title": "Đục lỗ 6: AI và cách học ngoại ngữ (人工智慧與語言學習)",
+    "passageParts": [
+      "隨著科技的進步，人工智慧已經成為學習外語的好幫手。現在我們可以隨時隨地跟AI練習口說對話，並請它幫忙 ",
+      {
+        "blank": 1
+      },
+      " 文法錯誤。這種個人化的學習方式，已經成為未來教育的 ",
+      {
+        "blank": 2
+      },
+      "。不過，科技只是輔助工具，真正決定學習成效的，還是我們自己的努力與 ",
+      {
+        "blank": 3
+      },
+      "。"
+    ],
+    "passageZhFull": "隨著科技的進步，人工智慧已經成為學習外語的好幫手。現在我們可以隨時隨地跟AI練習口說對話，並請它幫忙分析文法錯誤。這種個人化的學習方式，已經成為未來教育的趨勢。不過，科技只是輔助工具，真正決定學習成效的，還是我們自己的努力與堅持。",
+    "passagePy": "Suízhe kējì de jìnbù, réngōng zhìhuì yǐjīng chéngwéi xuéxí wàiyǔ de hǎo bāngshǒu. Xiànzài wǒmen kěyǐ suíshí suídì gēn AI liànxí kǒushuō duìhuà, bìng qǐng tā bāngmáng fēnxī wénfǎ cuòwù. Zhè zhǒng gèrén huà de xuéxí fāngshì, yǐjīng chéngwéi wèilái jiàoyù de qūshì. Búguò, kējì zhǐshì fǔzhù gōngjù, zhēnzhèng juédìng xuéxí chéngxiào de, háishì wǒmen zìjǐ de nǔlì yǔ jiānchí.",
+    "passageVi": "Cùng với sự tiến bộ của khoa học công nghệ, trí tuệ nhân tạo đã trở thành trợ thủ đắc lực trong việc học ngoại ngữ. Hiện nay chúng ta có thể luyện nói hội thoại với AI mọi lúc mọi nơi và nhờ nó phân tích lỗi ngữ pháp. Phương pháp học cá nhân hóa này đã trở thành xu hướng của giáo dục tương lai. Tuy nhiên, công nghệ chỉ là công cụ hỗ trợ; điều thực sự quyết định hiệu quả học tập vẫn là sự nỗ lực và kiên trì của chính chúng ta.",
+    "vocabNotes": [
+      {
+        "zh": "分析",
+        "py": "fēnxī",
+        "vi": "phân tích"
+      },
+      {
+        "zh": "趨勢",
+        "py": "qūshì",
+        "vi": "xu hướng"
+      },
+      {
+        "zh": "輔助",
+        "py": "fǔzhù",
+        "vi": "hỗ trợ"
+      },
+      {
+        "zh": "堅持",
+        "py": "jiānchí",
+        "vi": "kiên trì"
+      }
+    ],
+    "blanks": [
+      {
+        "num": 1,
+        "options": [
+          {
+            "zh": "分析",
+            "py": "fēnxī",
+            "vi": "phân tích"
+          },
+          {
+            "zh": "製造",
+            "py": "zhìzào",
+            "vi": "chế tạo"
+          },
+          {
+            "zh": "浪費",
+            "py": "làngfèi",
+            "vi": "lãng phí"
+          },
+          {
+            "zh": "拒絕",
+            "py": "jùjué",
+            "vi": "từ chối"
+          }
+        ],
+        "answer": 0
+      },
+      {
+        "num": 2,
+        "options": [
+          {
+            "zh": "歷史",
+            "py": "lìshǐ",
+            "vi": "lịch sử"
+          },
+          {
+            "zh": "趨勢",
+            "py": "qūshì",
+            "vi": "xu hướng"
+          },
+          {
+            "zh": "秘密",
+            "py": "mìmì",
+            "vi": "bí mật"
+          },
+          {
+            "zh": "缺點",
+            "py": "quēdiǎn",
+            "vi": "khuyết điểm"
+          }
+        ],
+        "answer": 1
+      },
+      {
+        "num": 3,
+        "options": [
+          {
+            "zh": "猶豫",
+            "py": "yóuyù",
+            "vi": "do dự"
+          },
+          {
+            "zh": "抱怨",
+            "py": "bàoyuàn",
+            "vi": "phàn nàn"
+          },
+          {
+            "zh": "堅持",
+            "py": "jiānchí",
+            "vi": "kiên trì"
+          },
+          {
+            "zh": "比較",
+            "py": "bǐjiào",
+            "vi": "so sánh"
+          }
+        ],
+        "answer": 2
+      }
+    ]
   }
 ];
