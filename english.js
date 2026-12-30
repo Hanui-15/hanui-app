@@ -10351,6 +10351,43 @@ window.APP_EN_GRAMMAR = [
     "en": "She has been studying English for two hours.",
     "vi": "Cô ấy đã học tiếng Anh liên tục được hai tiếng đồng hồ rồi."
   }
+,
+  {
+    "id": "EN-G31",
+    "num": 31,
+    "title": "Câu tường thuật (Reported Speech)",
+    "formula": "S + said (that) / told + O + (that) + S + V(lùi 1 thì)",
+    "note": "Khi thuật lại lời người khác: hiện tại đơn -> quá khứ đơn, will -> would, can -> could; đổi đại từ và trạng từ (today -> that day, tomorrow -> the next day).",
+    "en": "She said that she was busy. He told me he would call back.",
+    "vi": "Cô ấy nói rằng cô ấy đang bận. Anh ấy bảo tôi anh ấy sẽ gọi lại."
+  },
+  {
+    "id": "EN-G32",
+    "num": 32,
+    "title": "Động từ khiếm khuyết (Modal Verbs: must / have to / should / might)",
+    "formula": "S + must / have to / should / might + V(nguyên mẫu)",
+    "note": "must: bắt buộc chủ quan / suy đoán chắc chắn; have to: bắt buộc khách quan; should: nên (lời khuyên); might: có lẽ (khả năng thấp).",
+    "en": "You must wear a helmet. You should rest if you feel tired.",
+    "vi": "Bạn phải đội mũ bảo hiểm. Bạn nên nghỉ ngơi nếu cảm thấy mệt."
+  },
+  {
+    "id": "EN-G33",
+    "num": 33,
+    "title": "Câu điều kiện loại 2 & 3 (Giả định không có thật)",
+    "formula": "Loại 2: If + S + V2/were, S + would + V | Loại 3: If + S + had + V3, S + would have + V3",
+    "note": "Loại 2 giả định trái với hiện tại (dùng were cho mọi ngôi). Loại 3 giả định trái với quá khứ (tiếc nuối).",
+    "en": "If I were you, I would accept the offer. If I had studied harder, I would have passed.",
+    "vi": "Nếu tôi là bạn, tôi sẽ nhận lời đề nghị đó. Nếu tôi học chăm hơn thì tôi đã đỗ rồi."
+  },
+  {
+    "id": "EN-G34",
+    "num": 34,
+    "title": "Câu hỏi đuôi (Tag Questions)",
+    "formula": "Mệnh đề khẳng định, trợ động từ phủ định + S? | Mệnh đề phủ định, trợ động từ khẳng định + S?",
+    "note": "Dùng cuối câu để xác nhận thông tin. Vế trước khẳng định thì đuôi phủ định và ngược lại.",
+    "en": "You like coffee, don't you? She didn't come yesterday, did she?",
+    "vi": "Bạn thích cà phê phải không? Hôm qua cô ấy không đến đúng không?"
+  }
 ];
 window.APP_EN_NEXT_STEPS = [
   {
