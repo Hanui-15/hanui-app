@@ -1,8 +1,9 @@
-const CACHE_NAME = "hanui-v4.12";
+const CACHE_NAME = "hanui-v4.13";
 const ASSETS = [
   "./",
   "./index.html",
   "./vocab.js",
+  "./reading-zh.js",
   "./strokes.js",
   "./english.js",
   "./korean.js",
@@ -37,7 +38,10 @@ self.addEventListener("fetch", (event) => {
   const req = event.request;
   const url = new URL(req.url);
   const isHtml = req.mode === "navigate" || url.pathname === "/" || url.pathname.endsWith(".html");
-  const isNetworkFirst = isHtml || url.pathname.endsWith("manifest.json");
+  // Dữ liệu và mã (.js) cũng lấy bản mới trên mạng trước, mất mạng mới dùng bản đã lưu:
+  // sửa vocab.js, reading-zh.js... rồi push là máy đã cài app nhận được, không cần đổi CACHE_NAME.
+  const isScript = url.pathname.endsWith(".js");
+  const isNetworkFirst = isHtml || isScript || url.pathname.endsWith("manifest.json");
 
   if (isNetworkFirst) {
     event.respondWith(
@@ -49,7 +53,7 @@ self.addEventListener("fetch", (event) => {
           }
           return resp;
         })
-        .catch(() => caches.match(req).then((c) => c || caches.match("./index.html")))
+        .catch(() => caches.match(req).then((c) => c || (isScript ? Response.error() : caches.match("./index.html"))))
     );
     return;
   }

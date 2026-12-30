@@ -1408,7 +1408,7 @@
       // ==================== CẤU HÌNH TÊN ỨNG DỤNG ====================
       // Đổi tên ứng dụng tại đây (tự động cập nhật màn hình chào, tiêu đề và giao diện)
       const APP_NAME = "HANUI";
-      const APP_VERSION = "v4.12";
+      const APP_VERSION = "v4.13";
       // Bật/tắt nhanh màn hình chào mừng & linh vật (giữ nguyên dữ liệu để khôi phục lại sau)
       const ENABLE_WELCOME_SCREEN = false;
       const ENABLE_MASCOTS = false;
@@ -1835,13 +1835,13 @@
             const animEl = document.getElementById(uid + "-anim");
             const duration = Math.min(720, Math.max(260, len * 0.7)), start = performance.now();
             function tick(now) {
-              if (!isPlaying) return;
+              if (!isPlaying || !animEl.isConnected) return;
               const t = Math.min(1, (now - start) / duration);
               animEl.setAttribute("stroke-dashoffset", String(len * (1 - (1 - Math.pow(1 - t, 2)))));
               if (t < 1) { rafId = requestAnimationFrame(tick); }
               else {
                 setTimeout(() => {
-                  if (!isPlaying) return;
+                  if (!isPlaying || !animEl.isConnected) return;
                   if (activeStep + 1 < total) { activeStep += 1; drawFrame(activeStep, true); }
                   else { isPlaying = false; playBtn.textContent = "▶ Chạy lại"; }
                 }, 150);
