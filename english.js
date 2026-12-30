@@ -330,6 +330,65 @@ window.APP_EN_PRONUNCIATION = [
       }
     ]
   }
+,
+  {
+    "title": "Quy tắc phát âm đuôi -s/-es và -ed",
+    "items": [
+      {
+        "w": "books",
+        "ipa": "/bʊks/",
+        "tip": "đuôi /s/ sau p,k,t,f",
+        "vi": "những cuốn sách"
+      },
+      {
+        "w": "watches",
+        "ipa": "/ˈwɒtʃɪz/",
+        "tip": "đuôi /ɪz/ sau s,sh,ch,x,z",
+        "vi": "xem / đồng hồ"
+      },
+      {
+        "w": "worked",
+        "ipa": "/wɜːrkt/",
+        "tip": "đuôi /t/ sau âm vô thanh",
+        "vi": "đã làm việc"
+      },
+      {
+        "w": "wanted",
+        "ipa": "/ˈwɒntɪd/",
+        "tip": "đuôi /ɪd/ sau t, d",
+        "vi": "đã muốn"
+      }
+    ]
+  },
+  {
+    "title": "Âm câm & Trọng âm hay gặp (Silent Letters)",
+    "items": [
+      {
+        "w": "knight",
+        "ipa": "/naɪt/",
+        "tip": "k câm: nai-t",
+        "vi": "hiệp sĩ"
+      },
+      {
+        "w": "island",
+        "ipa": "/ˈaɪlənd/",
+        "tip": "s câm: ai-lần",
+        "vi": "hòn đảo"
+      },
+      {
+        "w": "receipt",
+        "ipa": "/rɪˈsiːt/",
+        "tip": "p câm: rì-xít",
+        "vi": "hóa đơn"
+      },
+      {
+        "w": "subtle",
+        "ipa": "/ˈsʌtl/",
+        "tip": "b câm: xất-tồ",
+        "vi": "tinh tế"
+      }
+    ]
+  }
 ];
 window.APP_EN_LESSONS = [
   {
@@ -9874,6 +9933,151 @@ window.APP_EN_VOCAB = [
     "exEn": "Recent research shows that sleep affects memory.",
     "exVi": "Nghiên cứu gần đây cho thấy giấc ngủ ảnh hưởng trí nhớ."
   }
+,
+  {
+    "id": "EN-775",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "efficient",
+    "ipa": "/ɪˈfɪʃnt/",
+    "tip": "i-phí-sần-t",
+    "pos": "Tt",
+    "vi": "Hiệu quả, năng suất",
+    "exEn": "This new method is much more efficient.",
+    "exVi": "Phương pháp mới này hiệu quả hơn nhiều."
+  },
+  {
+    "id": "EN-776",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "strategy",
+    "ipa": "/ˈstrætədʒi/",
+    "tip": "x-trá-tơ-ji",
+    "pos": "Dt",
+    "vi": "Chiến lược",
+    "exEn": "We need a clear marketing strategy.",
+    "exVi": "Chúng ta cần một chiến lược tiếp thị rõ ràng."
+  },
+  {
+    "id": "EN-777",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "collaborate",
+    "ipa": "/kəˈlæbəreɪt/",
+    "tip": "cờ-lá-bơ-rây-t",
+    "pos": "Đt",
+    "vi": "Hợp tác",
+    "exEn": "Our teams collaborate closely on this project.",
+    "exVi": "Các nhóm của chúng tôi hợp tác chặt chẽ trong dự án này."
+  },
+  {
+    "id": "EN-778",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "deadline",
+    "ipa": "/ˈdedlaɪn/",
+    "tip": "đét-lai",
+    "pos": "Dt",
+    "vi": "Hạn chót",
+    "exEn": "Please submit the report before the deadline.",
+    "exVi": "Vui lòng nộp báo cáo trước hạn chót."
+  },
+  {
+    "id": "EN-779",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "negotiate",
+    "ipa": "/nɪˈɡəʊʃieɪt/",
+    "tip": "ni-gâu-si-ây-t",
+    "pos": "Đt",
+    "vi": "Đàm phán, thương lượng",
+    "exEn": "They are trying to negotiate a better price.",
+    "exVi": "Họ đang cố gắng thương lượng một mức giá tốt hơn."
+  },
+  {
+    "id": "EN-780",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "priority",
+    "ipa": "/praɪˈɒrəti/",
+    "tip": "prai-ó-rơ-ti",
+    "pos": "Dt",
+    "vi": "Sự ưu tiên",
+    "exEn": "Customer satisfaction is our top priority.",
+    "exVi": "Sự hài lòng của khách hàng là ưu tiên hàng đầu của chúng tôi."
+  },
+  {
+    "id": "EN-781",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "flexible",
+    "ipa": "/ˈfleksəbl/",
+    "tip": "ph-léc-xơ-bồ",
+    "pos": "Tt",
+    "vi": "Linh hoạt",
+    "exEn": "Our company offers flexible working hours.",
+    "exVi": "Công ty chúng tôi có giờ làm việc linh hoạt."
+  },
+  {
+    "id": "EN-782",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "opportunity",
+    "ipa": "/ˌɒpəˈtjuːnəti/",
+    "tip": "o-pơ-tiu-nơ-ti",
+    "pos": "Dt",
+    "vi": "Cơ hội",
+    "exEn": "This is a great opportunity to learn new skills.",
+    "exVi": "Đây là cơ hội tuyệt vời để học các kỹ năng mới."
+  },
+  {
+    "id": "EN-783",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "sustainable",
+    "ipa": "/səˈsteɪnəbl/",
+    "tip": "xờ-x-tây-nơ-bồ",
+    "pos": "Tt",
+    "vi": "Bền vững",
+    "exEn": "We should invest in sustainable energy.",
+    "exVi": "Chúng ta nên đầu tư vào năng lượng bền vững."
+  },
+  {
+    "id": "EN-784",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "perspective",
+    "ipa": "/pəˈspektɪv/",
+    "tip": "pờ-x-péc-tiv",
+    "pos": "Dt",
+    "vi": "Góc nhìn, quan điểm",
+    "exEn": "Try to look at the issue from a different perspective.",
+    "exVi": "Hãy thử nhìn vấn đề từ một góc độ khác."
+  },
+  {
+    "id": "EN-785",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "overcome",
+    "ipa": "/ˌəʊvəˈkʌm/",
+    "tip": "âu-vờ-căm",
+    "pos": "Đt",
+    "vi": "Vượt qua",
+    "exEn": "She worked hard to overcome all difficulties.",
+    "exVi": "Cô ấy đã làm việc chăm chỉ để vượt qua mọi khó khăn."
+  },
+  {
+    "id": "EN-786",
+    "lesson": "EN-L28",
+    "lessonTitle": "Bài 28: Luyện thi IELTS cơ bản",
+    "en": "significant",
+    "ipa": "/sɪɡˈnɪfɪkənt/",
+    "tip": "xích-ní-phi-cần-t",
+    "pos": "Tt",
+    "vi": "Đáng kể, quan trọng",
+    "exEn": "There has been a significant increase in sales.",
+    "exVi": "Doanh số đã có sự gia tăng đáng kể."
+  }
 ];
 window.APP_EN_GRAMMAR = [
   {
@@ -10091,6 +10295,61 @@ window.APP_EN_GRAMMAR = [
     "note": "who thay cho người, which thay cho vật, that thay cho cả hai. Dùng để nối hai câu thành một câu dài, ăn điểm trong IELTS Writing / Speaking.",
     "en": "The man who called you is my boss. This is the book that I recommended.",
     "vi": "Người đàn ông đã gọi cho bạn là sếp của tôi. Đây là cuốn sách mà tôi đã giới thiệu."
+  }
+,
+  {
+    "id": "EN-G25",
+    "num": 25,
+    "title": "Thì Hiện tại hoàn thành (Present Perfect)",
+    "formula": "S + have/has + V3 (Past Participle)",
+    "note": "Diễn tả hành động đã xảy ra trong quá khứ nhưng còn kết quả ở hiện tại, hoặc trải nghiệm (ever, never, already, yet, since, for).",
+    "en": "I have lived here for five years. She has already finished her work.",
+    "vi": "Tôi đã sống ở đây được năm năm. Cô ấy đã làm xong việc rồi."
+  },
+  {
+    "id": "EN-G26",
+    "num": 26,
+    "title": "Thì Quá khứ tiếp diễn (Past Continuous)",
+    "formula": "S + was/were + V-ing",
+    "note": "Diễn tả hành động đang xảy ra tại một thời điểm cụ thể trong quá khứ, hoặc đang xảy ra thì có hành động khác xen vào (when/while).",
+    "en": "I was cooking when you called me last night.",
+    "vi": "Tối qua tôi đang nấu ăn thì bạn gọi cho tôi."
+  },
+  {
+    "id": "EN-G27",
+    "num": 27,
+    "title": "Thì Quá khứ hoàn thành (Past Perfect)",
+    "formula": "S + had + V3",
+    "note": "Diễn tả một hành động đã xảy ra và hoàn thành TRƯỚC một hành động khác trong quá khứ.",
+    "en": "The train had left before we arrived at the station.",
+    "vi": "Chuyến tàu đã rời đi trước khi chúng tôi đến nhà ga."
+  },
+  {
+    "id": "EN-G28",
+    "num": 28,
+    "title": "Thì Tương lai gần (Near Future - be going to)",
+    "formula": "S + am/is/are + going to + V(nguyên mẫu)",
+    "note": "Diễn tả dự định, kế hoạch đã có từ trước hoặc dự đoán có căn cứ rõ ràng ở hiện tại.",
+    "en": "Look at those dark clouds! It is going to rain.",
+    "vi": "Nhìn những đám mây đen kia kìa! Trời sắp mưa rồi."
+  },
+  {
+    "id": "EN-G29",
+    "num": 29,
+    "title": "Thì Tương lai tiếp diễn (Future Continuous)",
+    "formula": "S + will be + V-ing",
+    "note": "Diễn tả hành động sẽ đang diễn ra tại một thời điểm xác định trong tương lai.",
+    "en": "At 9 a.m. tomorrow, I will be attending a meeting.",
+    "vi": "Vào 9 giờ sáng mai, tôi sẽ đang tham dự một cuộc họp."
+  },
+  {
+    "id": "EN-G30",
+    "num": 30,
+    "title": "Thì Hiện tại hoàn thành tiếp diễn (Present Perfect Continuous)",
+    "formula": "S + have/has + been + V-ing",
+    "note": "Nhấn mạnh tính liên tục của hành động bắt đầu từ quá khứ, kéo dài đến hiện tại và có thể còn tiếp tục.",
+    "en": "She has been studying English for two hours.",
+    "vi": "Cô ấy đã học tiếng Anh liên tục được hai tiếng đồng hồ rồi."
   }
 ];
 window.APP_EN_NEXT_STEPS = [
