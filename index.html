@@ -993,7 +993,136 @@
       z-index: 3;
       pointer-events: none;
     }
-  </style>
+  /* === HANUI Quick Tools: Dark Mode, Large Text, Study Method & TTS === */
+body.dark-mode {
+  background: #0f172a !important;
+  color: #e2e8f0 !important;
+}
+body.dark-mode .hud-header,
+body.dark-mode .card,
+body.dark-mode .vocab-card,
+body.dark-mode .modal-box,
+body.dark-mode .panel,
+body.dark-mode .reading-card {
+  background: #1e293b !important;
+  color: #e2e8f0 !important;
+  border-color: #334155 !important;
+}
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background: #0f172a !important;
+  color: #f8fafc !important;
+  border-color: #475569 !important;
+}
+body.large-text {
+  font-size: 18px !important;
+}
+body.large-text .hanzi,
+body.large-text .zh-word,
+body.large-text .word-main,
+body.large-text .jp-char,
+body.large-text .kr-char {
+  font-size: 1.35em !important;
+}
+#hanuiQuickTools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+  padding: 6px 14px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.hanui-tool-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+}
+body.dark-mode .hanui-tool-btn {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+.hanui-tool-btn.active {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+.hanui-tts-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 6px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #0f172a;
+  font-size: 12px;
+  cursor: pointer;
+  vertical-align: middle;
+}
+body.dark-mode .hanui-tts-btn {
+  background: #334155;
+  color: #f8fafc;
+  border-color: #475569;
+}
+#hanuiMethodModal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(15, 23, 42, 0.65);
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+#hanuiMethodModal.open {
+  display: flex;
+}
+.hanui-method-box {
+  background: #ffffff;
+  color: #0f172a;
+  max-width: 680px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+body.dark-mode .hanui-method-box {
+  background: #1e293b;
+  color: #e2e8f0;
+}
+.hanui-method-box h3 {
+  margin-top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hanui-method-sec {
+  margin-bottom: 14px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+body.dark-mode .hanui-method-sec {
+  background: #0f172a;
+  border-color: #334155;
+}
+</style>
 </head>
 <body>
   <!-- MÀN HÌNH CHÀO GIÁNG SINH VỚI 4 LINH THÚ (ẩn mặc định khi ENABLE_WELCOME_SCREEN = false) -->
@@ -3531,5 +3660,102 @@
       refreshAllViews();
     })();
   </script>
+<div id="hanuiQuickTools">
+  <button type="button" class="hanui-tool-btn" id="btnToggleDark">🌙 Chế độ tối</button>
+  <button type="button" class="hanui-tool-btn" id="btnToggleLarge">🔍 Cỡ chữ lớn</button>
+  <button type="button" class="hanui-tool-btn" id="btnOpenMethod">❓ Phương pháp học</button>
+</div>
+
+<div id="hanuiMethodModal" role="dialog" aria-modal="true" aria-label="Phương pháp học hiệu quả">
+  <div class="hanui-method-box">
+    <h3>
+      <span>📖 Phương pháp học hiệu quả (4 ngôn ngữ)</span>
+      <button type="button" class="hanui-tool-btn" id="btnCloseMethod">✕ Đóng</button>
+    </h3>
+    <div class="hanui-method-sec">
+      <strong>🇹🇼 Tiếng Trung Phồn thể</strong>
+      <ul>
+        <li><b>Nền tảng:</b> Nắm chắc Pinyin, 4 thanh điệu + thanh nhẹ và bộ thủ cơ bản.</li>
+        <li><b>Từ mới:</b> Học theo chủ đề, bấm loa 🔊 nghe và đọc to câu ví dụ.</li>
+        <li><b>Thực hành:</b> Làm <i>Ghép câu</i> để nhớ trật tự từ, sau đó làm <i>Đọc hiểu & Đục lỗ</i> để đối chiếu Pinyin + nghĩa tiếng Việt.</li>
+      </ul>
+    </div>
+    <div class="hanui-method-sec">
+      <strong>🇬🇧 Tiếng Anh</strong>
+      <ul>
+        <li><b>Phát âm:</b> Luyện bảng IPA, quy tắc đuôi <code>-s/-es</code>, <code>-ed</code> và âm câm trước khi học nhiều từ.</li>
+        <li><b>Từ vựng & Ngữ pháp:</b> Học từ kèm câu ví dụ, nắm chắc các thì cốt lõi, câu điều kiện và câu tường thuật.</li>
+      </ul>
+    </div>
+    <div class="hanui-method-sec">
+      <strong>🇯🇵 Tiếng Nhật</strong>
+      <ul>
+        <li><b>Bảng chữ cái:</b> Thuộc lòng Hiragana & Katakana trong tuần đầu, bỏ dần Romaji.</li>
+        <li><b>Ngữ pháp:</b> Tập trung vào trợ từ (<code>は, が, を, に, で</code>) và các thể động từ.</li>
+      </ul>
+    </div>
+    <div class="hanui-method-sec">
+      <strong>🇰🇷 Tiếng Hàn</strong>
+      <ul>
+        <li><b>Bảng chữ cái:</b> Nắm chắc ghép vần Hangul, phụ âm cuối (Patchim) và quy tắc nối âm.</li>
+        <li><b>Ngữ pháp:</b> Phân biệt rõ đuôi câu lịch sự và thân mật ngay từ đầu.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const btnDark = document.getElementById('btnToggleDark');
+  const btnLarge = document.getElementById('btnToggleLarge');
+  const btnMethod = document.getElementById('btnOpenMethod');
+  const btnClose = document.getElementById('btnCloseMethod');
+  const modal = document.getElementById('hanuiMethodModal');
+  const header = document.querySelector('.hud-header');
+  const tools = document.getElementById('hanuiQuickTools');
+  if (header && tools && header.parentNode) {
+    header.parentNode.insertBefore(tools, header.nextSibling);
+  }
+
+  function applyPrefs() {
+    const isDark = localStorage.getItem('hanui_dark') === '1';
+    const isLarge = localStorage.getItem('hanui_large') === '1';
+    document.body.classList.toggle('dark-mode', isDark);
+    document.body.classList.toggle('large-text', isLarge);
+    if (btnDark) btnDark.classList.toggle('active', isDark);
+    if (btnLarge) btnLarge.classList.toggle('active', isLarge);
+  }
+  applyPrefs();
+
+  if (btnDark) btnDark.addEventListener('click', function () {
+    const next = localStorage.getItem('hanui_dark') !== '1';
+    localStorage.setItem('hanui_dark', next ? '1' : '0');
+    applyPrefs();
+  });
+  if (btnLarge) btnLarge.addEventListener('click', function () {
+    const next = localStorage.getItem('hanui_large') !== '1';
+    localStorage.setItem('hanui_large', next ? '1' : '0');
+    applyPrefs();
+  });
+  if (btnMethod && modal) btnMethod.addEventListener('click', function () {
+    modal.classList.add('open');
+  });
+  if (btnClose && modal) btnClose.addEventListener('click', function () {
+    modal.classList.remove('open');
+  });
+  if (modal) modal.addEventListener('click', function (e) {
+    if (e.target === modal) modal.classList.remove('open');
+  });
+
+  window.hanuiSpeak = function (text, lang) {
+    if (!('speechSynthesis' in window) || !text) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = lang || 'zh-TW';
+    u.rate = 0.92;
+    window.speechSynthesis.speak(u);
+  };
+})();
+</script>
 </body>
 </html>
