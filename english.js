@@ -10388,6 +10388,25 @@ window.APP_EN_GRAMMAR = [
     "en": "You like coffee, don't you? She didn't come yesterday, did she?",
     "vi": "Bạn thích cà phê phải không? Hôm qua cô ấy không đến đúng không?"
   }
+,
+  {
+    "id": "EN-G35",
+    "num": 35,
+    "title": "Động từ bất quy tắc: Hướng dẫn cách dùng 3 cột (V1 / V2 / V3)",
+    "formula": "V1 (Nguyên mẫu) | V2 (Quá khứ đơn) | V3 (Quá khứ phân từ)",
+    "note": "Cách dùng: V1 dùng cho Hiện tại đơn & sau will/can/should/to. V2 CHỈ dùng cho câu khẳng định Quá khứ đơn. V3 dùng sau have/has/had (các thì Hoàn thành) và sau be (Câu bị động).",
+    "en": "I go (V1) to work. Yesterday I went (V2) home early. I have gone (V3) there twice.",
+    "vi": "Tôi đi làm (V1). Hôm qua tôi về nhà sớm (V2). Tôi đã đến đó hai lần (V3)."
+  },
+  {
+    "id": "EN-G36",
+    "num": 36,
+    "title": "Bảng Động từ bất quy tắc thông dụng (Nhóm theo quy luật dễ nhớ)",
+    "formula": "Nhóm A-A-A: cut-cut-cut, put-put-put, read-read-read | Nhóm A-B-B: buy-bought-bought, make-made-made, find-found-found, get-got-got, have-had-had, say-said-said, tell-told-told | Nhóm A-B-C: go-went-gone, do-did-done, see-saw-seen, eat-ate-eaten, drink-drank-drunk, write-wrote-written, speak-spoke-spoken, take-took-taken, give-gave-given, know-knew-known",
+    "note": "Mẹo học: Nhóm A-A-A giữ nguyên 3 cột; Nhóm A-B-B có V2 và V3 giống hệt nhau; Nhóm A-B-C cần thuộc kỹ cả 3 cột vì dùng rất nhiều hằng ngày.",
+    "en": "She bought (V2) a book and has read (V3) it. They have written (V3) three emails.",
+    "vi": "Cô ấy đã mua một cuốn sách và đã đọc nó. Họ đã viết ba email rồi."
+  }
 ];
 window.APP_EN_NEXT_STEPS = [
   {
