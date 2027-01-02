@@ -1280,6 +1280,7 @@ body.dark-mode .hanui-method-sec {
               <option value="MASTERED">Chỉ các từ đã học / đã thuộc</option>
               <option value="A1">Cấp độ A1</option>
               <option value="A2">Cấp độ A2</option>
+              <option value="B">Cấp độ B1–B2</option>
             </select>
           </div>
           <div style="margin-bottom:14px;">
@@ -1311,6 +1312,7 @@ body.dark-mode .hanui-method-sec {
               <option value="MASTERED">Chỉ các từ đã học / đã thuộc</option>
               <option value="A1">Cấp độ A1</option>
               <option value="A2">Cấp độ A2</option>
+              <option value="B">Cấp độ B1–B2</option>
             </select>
           </div>
           <div style="margin-bottom:14px;">
@@ -1537,7 +1539,7 @@ body.dark-mode .hanui-method-sec {
       // ==================== CẤU HÌNH TÊN ỨNG DỤNG ====================
       // Đổi tên ứng dụng tại đây (tự động cập nhật màn hình chào, tiêu đề và giao diện)
       const APP_NAME = "HANUI";
-      const APP_VERSION = "v4.13";
+      const APP_VERSION = "v4.14";
       // Bật/tắt nhanh màn hình chào mừng & linh vật (giữ nguyên dữ liệu để khôi phục lại sau)
       const ENABLE_WELCOME_SCREEN = false;
       const ENABLE_MASCOTS = false;
@@ -1605,7 +1607,7 @@ body.dark-mode .hanui-method-sec {
 
       // ==================== DATA ADAPTERS ====================
       const LANG_META = {
-        zh: { code: "zh", flag: "🇹🇼", short: "Trung", name: "Tiếng Trung Phồn Thể", speech: "zh-TW", level: "TOCFL A1–A2" },
+        zh: { code: "zh", flag: "🇹🇼", short: "Trung", name: "Tiếng Trung Phồn Thể", speech: "zh-TW", level: "TOCFL A1–B2" },
         en: { code: "en", flag: "🇬🇧", short: "Anh", name: "Tiếng Anh", speech: "en-US", level: "Số 0 → A2 + Công sở & Luyện thi" },
         ko: { code: "ko", flag: "🇰🇷", short: "Hàn", name: "Tiếng Hàn", speech: "ko-KR", level: "Số 0 → TOPIK 1" },
         ja: { code: "ja", flag: "🇯🇵", short: "Nhật", name: "Tiếng Nhật", speech: "ja-JP", level: "Số 0 → N5" },
@@ -1619,7 +1621,8 @@ body.dark-mode .hanui-method-sec {
         if (n <= 18) return "Chặng 3: Ăn uống, Mua sắm & Đi lại (A1)";
         if (n <= 21) return "Chặng 4: Tính từ & Động từ cốt lõi (A1)";
         if (n <= 30) return "Chặng 5: Giao tiếp mở rộng (A2 - Phần 1)";
-        return "Chặng 6: Đời sống & Tình huống nâng cao (A2 - Phần 2)";
+        if (n <= 39) return "Chặng 6: Đời sống & Tình huống nâng cao (A2 - Phần 2)";
+        return "Chặng 7: Công việc, Xã hội & Tư duy (B1–B2)";
       }
 
       const DATASETS = {
@@ -2037,6 +2040,7 @@ body.dark-mode .hanui-method-sec {
             '<span class="badge ' + (state.lang === code ? 'badge-green' : 'badge-gray') + '">' + pct + '%</span>';
           btn.addEventListener("click", () => {
             state.lang = code;
+            pathFilter = "ALL";
             saveState();
             courseModal.classList.remove("open");
             refreshAllViews();
@@ -2081,9 +2085,10 @@ body.dark-mode .hanui-method-sec {
         const chipsEl = document.getElementById("pathFilterChips");
         if (state.lang === "zh") {
           chipsEl.innerHTML =
-            '<button type="button" class="chip ' + (pathFilter === "ALL" ? "active" : "") + '" data-val="ALL">Tất cả (39 bài)</button>' +
+            '<button type="button" class="chip ' + (pathFilter === "ALL" ? "active" : "") + '" data-val="ALL">Tất cả (' + ds.lessons.length + ' bài)</button>' +
             '<button type="button" class="chip ' + (pathFilter === "A1" ? "active" : "") + '" data-val="A1">A1 (21 bài)</button>' +
             '<button type="button" class="chip ' + (pathFilter === "A2" ? "active" : "") + '" data-val="A2">A2 (18 bài)</button>' +
+            '<button type="button" class="chip ' + (pathFilter === "B" ? "active" : "") + '" data-val="B">B1–B2 (2 bài)</button>' +
             '<button type="button" class="chip ' + (pathFilter === "TODO" ? "active" : "") + '" data-val="TODO">Chưa xong</button>';
         } else if (state.lang === "en") {
           const nA1 = ds.lessons.filter((l) => l.level === "A1").length;
@@ -2102,6 +2107,7 @@ body.dark-mode .hanui-method-sec {
 
         const filtered = ds.lessons.filter((l) => {
           if (pathFilter === "A1" || pathFilter === "A2") return l.level === pathFilter;
+          if (pathFilter === "B") return l.level.startsWith("B");
           if (pathFilter === "TODO") return !state.lessonCompleted[l.id];
           return true;
         });
@@ -2373,6 +2379,7 @@ body.dark-mode .hanui-method-sec {
         let pool = ds.vocab.filter((v) => {
           if (scopeVal === "MASTERED") return !!state.mastered[v.id];
           if (scopeVal === "A1" || scopeVal === "A2") return v.level === scopeVal;
+          if (scopeVal === "B") return v.level.startsWith("B");
           return true;
         });
         if (scopeVal === "MASTERED" && !pool.length) {

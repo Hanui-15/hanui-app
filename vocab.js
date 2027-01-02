@@ -311,6 +311,22 @@ window.APP_ZH_LESSONS = [
     "title": "Bài 39: Phó từ, Liên từ, Giới từ & Lượng từ A2 (Phần 2)",
     "short": "Bài 39 (A2)",
     "count": 20
+  },
+  {
+    "id": "ZH-L40",
+    "num": 40,
+    "level": "B1",
+    "title": "Bài 40: Công việc & Kỹ năng (B1)",
+    "short": "Bài 40 (B1)",
+    "count": 10
+  },
+  {
+    "id": "ZH-L41",
+    "num": 41,
+    "level": "B2",
+    "title": "Bài 41: Xã hội, Công nghệ & Tư duy (B2)",
+    "short": "Bài 41 (B2)",
+    "count": 10
   }
 ];
 window.APP_VOCAB = [

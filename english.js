@@ -332,8 +332,9 @@ window.APP_EN_PRONUNCIATION = [
   }
 ,
   {
-    "title": "Quy tắc phát âm đuôi -s/-es và -ed",
-    "items": [
+    "title": "5. Quy tắc phát âm đuôi -s/-es và -ed",
+    "rule": "Đuôi -s/-es đọc /s/ sau âm vô thanh (p, k, t, f), /ɪz/ sau âm xuýt (s, z, sh, ch, x), còn lại đọc /z/. Đuôi -ed đọc /t/ sau âm vô thanh, /ɪd/ sau t và d, còn lại đọc /d/.",
+    "pairs": [
       {
         "w": "books",
         "ipa": "/bʊks/",
@@ -361,8 +362,9 @@ window.APP_EN_PRONUNCIATION = [
     ]
   },
   {
-    "title": "Âm câm & Trọng âm hay gặp (Silent Letters)",
-    "items": [
+    "title": "6. Âm câm hay gặp (Silent Letters)",
+    "rule": "Một số chữ cái có viết nhưng không đọc: k trong 'kn-', s trong 'island', p trong 'receipt', b trong 'subtle'.",
+    "pairs": [
       {
         "w": "knight",
         "ipa": "/naɪt/",
@@ -404,10 +406,10 @@ window.APP_EN_LESSONS = [
     "id": "EN-L2",
     "num": 2,
     "level": "Số 0",
-    "title": "Bài 2: 4 quy tắc phát âm cốt lõi",
+    "title": "Bài 2: 6 quy tắc phát âm cốt lõi",
     "short": "Bài 2 (Phát âm)",
     "kind": "pron",
-    "count": 16
+    "count": 24
   },
   {
     "id": "EN-L3",
