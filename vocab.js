@@ -7042,12 +7042,13 @@ window.APP_VOCAB = [
     "vi": "Giúp, giúp đỡ",
     "lesson": "ZH-L17",
     "lessonNum": 17,
-    "exZh": "謝謝你今天幫忙我很多。",
-    "exPy": "Xièxie nǐ jīntiān bāngmáng wǒ hěn duō.",
+    "exZh": "謝謝你今天幫了我很多忙。",
+    "exPy": "Xièxie nǐ jīntiān bāng le wǒ hěn duō máng.",
     "chunks": [
       "謝謝你",
       "今天",
-      "幫忙我很多。"
+      "幫了我",
+      "很多忙。"
     ],
     "exVi": "Cảm ơn bạn hôm nay đã giúp đỡ tôi rất nhiều.",
     "extraExamples": [
@@ -10371,14 +10372,14 @@ window.APP_VOCAB = [
     "vi": "Đến muộn / đúng giờ",
     "lesson": "ZH-L25",
     "lessonNum": 25,
-    "exZh": "出門必須準時到。",
-    "exPy": "Chūmén bìxū zhǔnshí dào.",
+    "exZh": "開會必須準時到。",
+    "exPy": "Kāihuì bìxū zhǔnshí dào.",
     "chunks": [
-      "出門",
+      "開會",
       "必須",
       "準時到。"
     ],
-    "exVi": "Ra ngoài cần phải đến đúng giờ.",
+    "exVi": "Họp phải đến đúng giờ.",
     "extraExamples": [
       {
         "chunks": [
@@ -12656,12 +12657,12 @@ window.APP_VOCAB = [
     "vi": "Kích cỡ (size)",
     "lesson": "ZH-L31",
     "lessonNum": 31,
-    "exZh": "請問這件衣服還有小一號的大小嗎？",
-    "exPy": "Qǐngwèn zhè jiàn yīfu hái yǒu xiǎo yí hào de dàxiǎo ma?",
+    "exZh": "請問這件衣服還有小一號的嗎？",
+    "exPy": "Qǐngwèn zhè jiàn yīfu hái yǒu xiǎo yí hào de ma?",
     "chunks": [
       "請問這件衣服",
-      "還有小一號的",
-      "大小嗎？"
+      "還有",
+      "小一號的嗎？"
     ],
     "exVi": "Xin hỏi áo này còn cỡ nhỏ hơn không ạ?",
     "extraExamples": [
@@ -16723,7 +16724,7 @@ window.APP_VOCAB = [
     "lesson": "ZH-L40",
     "lessonNum": 40,
     "exZh": "我們必須盡快解決這個技術問題。",
-    "exPy": "Wǒmen bìxū jǐnkuài jiějué zhège jìshù wèntí.",
+    "exPy": "Wǒmen bìxū jìnkuài jiějué zhège jìshù wèntí.",
     "chunks": [
       "我們必須",
       "盡快解決",
@@ -18761,13 +18762,13 @@ window.APP_VOCAB = [
     "num": 405,
     "topic": "Chủ đề 25: Công trường & Ngành điện",
     "zh": "電線桿",
-    "py": "diànxiàngān",
+    "py": "diànxiàngǎn",
     "pos": "Dt",
     "vi": "Cột điện",
     "lesson": "ZH-L49",
     "lessonNum": 49,
     "exZh": "路邊有一根電線桿。",
-    "exPy": "Lùbiān yǒu yì gēn diànxiàngān.",
+    "exPy": "Lùbiān yǒu yì gēn diànxiàngǎn.",
     "chunks": [
       "路邊",
       "有一根",
