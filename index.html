@@ -1008,6 +1008,8 @@ body.dark-mode .reading-card {
   color: #e2e8f0 !important;
   border-color: #334155 !important;
 }
+/* Khung bài học vẫn nền sáng ở chế độ tối nên giữ chữ đậm */
+body.dark-mode .runner-overlay { color: #0f172a; }
 body.dark-mode input,
 body.dark-mode select,
 body.dark-mode textarea {
@@ -1215,6 +1217,7 @@ body.dark-mode .hanui-method-sec {
     <section id="view-review" class="view">
       <div class="chips" id="revSubTabs" style="margin-bottom:10px;">
         <button type="button" class="chip active" data-sub="srs">🔁 Lịch &amp; SRS</button>
+        <button type="button" class="chip" data-sub="topic">🎯 Ôn theo chủ đề</button>
         <button type="button" class="chip" data-sub="typezh">⏱️ Gõ chữ Hán (10s)</button>
         <button type="button" class="chip" data-sub="typevi">⌨️ Hán → Nghĩa Việt</button>
         <button type="button" class="chip" data-sub="reading">📖 Đọc hiểu &amp; Đục lỗ</button>
@@ -1329,6 +1332,9 @@ body.dark-mode .hanui-method-sec {
 
       <!-- 2D: Tab riêng Đọc hiểu đoạn văn & Đục lỗ Tiếng Trung -->
       <div id="revReadingPane" style="display:none;"></div>
+
+      <!-- 2E: Ôn theo chủ đề, nhiều dạng bài -->
+      <div id="revTopicPane" style="display:none;"></div>
     </section>
 
     <!-- TAB 3: TRA CỨU (TỪ ĐIỂN / BẢNG CHỮ CÁI / NGỮ PHÁP) -->
@@ -1539,7 +1545,7 @@ body.dark-mode .hanui-method-sec {
       // ==================== CẤU HÌNH TÊN ỨNG DỤNG ====================
       // Đổi tên ứng dụng tại đây (tự động cập nhật màn hình chào, tiêu đề và giao diện)
       const APP_NAME = "HANUI";
-      const APP_VERSION = "v4.14";
+      const APP_VERSION = "v4.15";
       // Bật/tắt nhanh màn hình chào mừng & linh vật (giữ nguyên dữ liệu để khôi phục lại sau)
       const ENABLE_WELCOME_SCREEN = false;
       const ENABLE_MASCOTS = false;
@@ -1622,7 +1628,9 @@ body.dark-mode .hanui-method-sec {
         if (n <= 21) return "Chặng 4: Tính từ & Động từ cốt lõi (A1)";
         if (n <= 30) return "Chặng 5: Giao tiếp mở rộng (A2 - Phần 1)";
         if (n <= 39) return "Chặng 6: Đời sống & Tình huống nâng cao (A2 - Phần 2)";
-        return "Chặng 7: Công việc, Xã hội & Tư duy (B1–B2)";
+        if (n <= 41) return "Chặng 7: Công việc, Xã hội & Tư duy (B1–B2)";
+        if (n <= 45) return "Chặng 8: Mở rộng chủ đề quen thuộc (A2)";
+        return "Chặng 9: Chủ đề mới theo tình huống (A2)";
       }
 
       const DATASETS = {
@@ -2086,8 +2094,8 @@ body.dark-mode .hanui-method-sec {
         if (state.lang === "zh") {
           chipsEl.innerHTML =
             '<button type="button" class="chip ' + (pathFilter === "ALL" ? "active" : "") + '" data-val="ALL">Tất cả (' + ds.lessons.length + ' bài)</button>' +
-            '<button type="button" class="chip ' + (pathFilter === "A1" ? "active" : "") + '" data-val="A1">A1 (21 bài)</button>' +
-            '<button type="button" class="chip ' + (pathFilter === "A2" ? "active" : "") + '" data-val="A2">A2 (18 bài)</button>' +
+            '<button type="button" class="chip ' + (pathFilter === "A1" ? "active" : "") + '" data-val="A1">A1 (' + ds.lessons.filter((l) => l.level === "A1").length + ' bài)</button>' +
+            '<button type="button" class="chip ' + (pathFilter === "A2" ? "active" : "") + '" data-val="A2">A2 (' + ds.lessons.filter((l) => l.level === "A2").length + ' bài)</button>' +
             '<button type="button" class="chip ' + (pathFilter === "B" ? "active" : "") + '" data-val="B">B1–B2 (2 bài)</button>' +
             '<button type="button" class="chip ' + (pathFilter === "TODO" ? "active" : "") + '" data-val="TODO">Chưa xong</button>';
         } else if (state.lang === "en") {
@@ -2314,12 +2322,233 @@ body.dark-mode .hanui-method-sec {
           });
         }
 
+        // Điền từ / nghe câu cho 2 từ cuối, vốn chưa có câu hỏi riêng
+        activeItems.slice(4, 6).forEach((v, i) => {
+          const order = i ? ["listen_sentence", "cloze"] : ["cloze", "listen_sentence"];
+          const extra = makeExercise(order[0], v, allVocab) || makeExercise(order[1], v, allVocab);
+          if (extra) exercises.push(extra);
+        });
+
         // Extra second match if review
         if (activeItems.length >= 6) {
           exercises.push({ type: "match_pairs", pairs: activeItems.slice(2, 6) });
         }
 
         return exercises;
+      }
+
+      // ==================== CÁC DẠNG BÀI ÔN THEO CHỦ ĐỀ ====================
+      const REV_KINDS = [
+        { id: "cloze", label: "🧩 Điền từ vào câu" },
+        { id: "listen_sentence", label: "🎧 Nghe câu chọn nghĩa" },
+        { id: "listen_type", label: "✏️ Nghe rồi gõ lại" },
+        { id: "true_false", label: "⚖️ Đúng hay sai" },
+        { id: "tone_pick", label: "🎵 Chọn thanh điệu", lang: "zh" },
+        { id: "meaning_word", label: "👀 Nghĩa → chọn từ" },
+        { id: "build_sentence", label: "✍️ Xếp câu" }
+      ];
+      const topicOf = (v) => (v.lessonTitle || "").replace(/^Bài \d+:\s*/, "");
+      const wordParts = (w) => (w || "").split(/[\/／]/).map((p) => p.replace(/[(（][^)）]*[)）]/g, "").trim()).filter(Boolean);
+
+      // Tìm vị trí của từ trong câu mẫu; bỏ qua nếu nó chỉ là một phần của từ khác dài hơn (vd 天 trong 今天)
+      function findWordInSentence(v, vocab) {
+        const sents = [{ o: v.exOrigin, vi: v.exVi }].concat((v.extraExamples || []).map((e) => ({ o: e.exZh, vi: e.exVi })));
+        for (const s of sents) {
+          if (!s.o || !s.vi) continue;
+          for (const raw of wordParts(v.word)) {
+            const part = raw.replace(/[.!?。！？]+$/, "");
+            if (!part || (state.lang === "ja" && part.length < 2)) continue;
+            let at = -1;
+            if (state.lang === "en") {
+              const m = new RegExp("(^|[^A-Za-z'])(" + part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![A-Za-z'])", "i").exec(s.o);
+              if (m) at = m.index + m[1].length;
+            } else {
+              at = s.o.indexOf(part);
+              if (at >= 0 && vocab.some((x) => wordParts(x.word).some((p) => p.length > part.length && p.includes(part) && s.o.includes(p)))) at = -1;
+            }
+            const rest = at < 0 ? "" : (s.o.slice(0, at) + s.o.slice(at + part.length)).replace(/[\s.,!?。，！？、]/g, "");
+            if (rest.length >= 2) return { before: s.o.slice(0, at), part: s.o.substr(at, part.length), after: s.o.slice(at + part.length), full: s.o, vi: s.vi };
+          }
+        }
+        return null;
+      }
+
+      const TONE_ROWS = ["aāáǎà", "eēéěè", "iīíǐì", "oōóǒò", "uūúǔù", "üǖǘǚǜ"];
+      function toneVariants(py) {
+        const spots = [];
+        [...py].forEach((ch, i) => {
+          const row = TONE_ROWS.find((r) => r.indexOf(ch) > 0);
+          if (row) spots.push({ i, row, ch });
+        });
+        if (!spots.length) return null;
+        const s = spots[Math.floor(Math.random() * spots.length)];
+        return [...s.row].slice(1).filter((c) => c !== s.ch).map((c) => { const a = [...py]; a[s.i] = c; return a.join(""); });
+      }
+
+      // Trả về một câu hỏi, hoặc null nếu từ này không hợp với dạng bài
+      function makeExercise(kind, v, vocab) {
+        const zhCls = state.lang === "zh" ? "zh" : "";
+        const answer = v.word + " (" + v.phonetic + ") = " + v.vi;
+        if (kind === "cloze") {
+          const f = findWordInSentence(v, vocab);
+          if (!f) return null;
+          const seen = new Set([f.part.toLowerCase()]);
+          const own = wordParts(v.word);
+          const wrong = [];
+          shuffleArr(vocab).some((x) => {
+            const p = wordParts(x.word)[0];
+            if (p && x.vi !== v.vi && !own.includes(p) && !seen.has(p.toLowerCase()) && (!v.pos || x.pos === v.pos)) { seen.add(p.toLowerCase()); wrong.push(p); }
+            return wrong.length >= 3;
+          });
+          if (wrong.length < 2) return null;
+          // Câu Latinh: bỏ dấu cuối và viết hoa đầu câu như nhau để không lộ đáp án
+          wrong.forEach((t, i) => {
+            t = t.replace(/[.!?]+$/, "");
+            wrong[i] = /^[A-Z]/.test(f.part) && !f.before ? t.charAt(0).toUpperCase() + t.slice(1) : t;
+          });
+          return {
+            type: "choice", item: v, label: "🧩 Điền từ vào câu", title: "Chọn từ đúng cho chỗ trống:",
+            promptHtml: '<div class="' + zhCls + '" style="font-size:20px;font-weight:800;line-height:1.7;">' + f.before + '<span style="color:var(--blue);"> ____ </span>' + f.after + '</div><div style="font-size:13px;color:var(--muted);margin-top:6px;">' + f.vi + '</div>',
+            sayAfter: f.full, hint: f.full + " — " + answer,
+            options: shuffleArr([{ text: f.part, ok: true }].concat(wrong.map((t) => ({ text: t })))), cls: zhCls
+          };
+        }
+        if (kind === "listen_sentence") {
+          if (!v.exOrigin || !v.exVi) return null;
+          const seen = new Set([v.exVi]);
+          const wrong = shuffleArr(vocab).filter((x) => x.exVi && !seen.has(x.exVi) && seen.add(x.exVi)).slice(0, 3);
+          if (wrong.length < 2) return null;
+          return {
+            type: "choice", item: v, label: "🎧 Nghe câu chọn nghĩa", title: "Nghe cả câu rồi chọn nghĩa đúng:",
+            say: v.exOrigin, hint: v.exOrigin + (v.exPy ? " (" + v.exPy + ")" : "") + " = " + v.exVi,
+            options: shuffleArr([{ text: v.exVi, ok: true }].concat(wrong.map((x) => ({ text: x.exVi }))))
+          };
+        }
+        if (kind === "true_false") {
+          const right = Math.random() < 0.5;
+          const norm = (x) => normalizeStr(x.vi);
+          const other = shuffleArr(vocab).find((x) => x.id !== v.id && x.word !== v.word && !norm(x).includes(norm(v)) && !norm(v).includes(norm(x)) && (!v.pos || x.pos === v.pos));
+          if (!right && !other) return null;
+          return {
+            type: "choice", item: v, label: "⚖️ Đúng hay sai", title: "Nghĩa này đúng hay sai?", weak: true,
+            promptHtml: '<div class="intro-word ' + zhCls + '">' + v.word + '</div><div style="font-size:18px;font-weight:800;margin-top:6px;">= ' + (right ? v.vi : other.vi) + ' ?</div>',
+            sayAfter: v.word, hint: answer,
+            options: [{ text: "✓ Đúng", ok: right }, { text: "✕ Sai", ok: !right }]
+          };
+        }
+        if (kind === "tone_pick") {
+          if (state.lang !== "zh" || /[\/／不一]/.test(v.word + v.phonetic)) return null;
+          const wrong = toneVariants(v.phonetic);
+          if (!wrong) return null;
+          return {
+            type: "choice", item: v, label: "🎵 Chọn thanh điệu", title: "Nghe và chọn pinyin đúng thanh điệu:",
+            promptHtml: '<div class="intro-word zh">' + v.word + '</div><div style="font-size:13px;color:var(--muted);">' + v.vi + '</div>',
+            say: v.word, hint: answer,
+            options: shuffleArr([{ text: v.phonetic, ok: true }].concat(wrong.map((t) => ({ text: t }))))
+          };
+        }
+        if (kind === "listen_type") return { type: "listen_type", item: v };
+        if (kind === "meaning_word") {
+          const dist = pickDistractors(vocab.filter((x) => x.vi !== v.vi || x.id === v.id), v.id, 3, (x) => x.word);
+          return dist.length >= 2 ? { type: "meaning_word", item: v, options: shuffleArr([v, ...dist]) } : null;
+        }
+        if (kind === "build_sentence") {
+          return v.chunks && v.chunks.length >= 2 && v.chunks.length <= 8 && v.exVi ? { type: "build_sentence", item: v, answerTokens: v.chunks } : null;
+        }
+        return null;
+      }
+
+      // Trộn đều các dạng bài; hết từ trong chủ đề thì quay vòng với dạng khác
+      function buildMixedExercises(pool, vocab, kinds, count) {
+        const out = [], used = new Set();
+        let words = shuffleArr(pool), k = 0;
+        for (let round = 0; round < kinds.length && out.length < count; round++) {
+          for (const v of words) {
+            if (out.length >= count) break;
+            for (let t = 0; t < kinds.length; t++) {
+              const kind = kinds[(k + t) % kinds.length], key = kind + "|" + v.id;
+              if (used.has(key)) continue;
+              const ex = makeExercise(kind, v, vocab);
+              if (!ex) continue;
+              used.add(key); out.push(ex); k += t + 1;
+              break;
+            }
+          }
+          words = shuffleArr(pool);
+        }
+        return out;
+      }
+
+      // Nghe rồi gõ: nhận chữ đúng, từ đồng âm, hoặc phiên âm không dấu
+      function matchDictation(typed, v, vocab) {
+        if (matchTargetWord(typed, v.word)) return true;
+        const plain = (s) => normalizeStr(s).replace(/[^a-z]/g, "");
+        if (state.lang !== "en") {
+          const t = plain(typed);
+          if (t && /^[\x00-\x7f\u00c0-\u024f\s]+$/.test(typed.normalize("NFC")) && v.phonetic.split("/").some((p) => plain(p) === t)) return true;
+        }
+        return state.lang === "zh" && vocab.some((x) => x.phonetic === v.phonetic && matchTargetWord(typed, x.word));
+      }
+
+      const topicPrefs = { scope: "ALL", count: 10, kinds: new Set(REV_KINDS.map((k) => k.id)) };
+      function renderTopicPane() {
+        const pane = document.getElementById("revTopicPane");
+        const ds = DATASETS[state.lang];
+        const groups = new Map();
+        ds.vocab.forEach((v) => { const t = topicOf(v); if (!groups.has(t)) groups.set(t, []); groups.get(t).push(v); });
+        const special = [
+          ["ALL", "Tất cả chủ đề", ds.vocab],
+          ["NEW", "Từ chưa thuộc", ds.vocab.filter((v) => !state.mastered[v.id])],
+          ["DONE", "Từ đã thuộc", ds.vocab.filter((v) => state.mastered[v.id])],
+          ["WRONG", "Từ hay sai", ds.vocab.filter((v) => state.wrongIds[v.id])]
+        ];
+        const poolOf = (s) => (special.find((x) => x[0] === s) || [])[2] || groups.get(s) || [];
+        if (!special.some((x) => x[0] === topicPrefs.scope) && !groups.has(topicPrefs.scope)) topicPrefs.scope = "ALL";
+        const kinds = REV_KINDS.filter((k) => !k.lang || k.lang === state.lang);
+        const opt = (val, txt) => '<option value="' + val.replace(/"/g, "&quot;") + '"' + (topicPrefs.scope === val ? " selected" : "") + '>' + txt + '</option>';
+        const lbl = 'style="font-size:12px;font-weight:700;color:var(--muted);display:block;margin-bottom:4px;"';
+        pane.innerHTML =
+          '<div class="panel">' +
+            '<div class="row-between" style="margin-bottom:6px;"><strong style="font-size:16px;">🎯 Ôn theo chủ đề</strong><span class="badge badge-blue">' + groups.size + ' chủ đề</span></div>' +
+            '<p style="margin:0 0 12px;font-size:13px;color:var(--muted);">Chọn chủ đề và dạng bài muốn luyện. App sẽ trộn đều các dạng đã chọn.</p>' +
+            '<div style="margin-bottom:10px;"><label for="topicScope" ' + lbl + '>Chủ đề</label><select id="topicScope" style="width:100%;">' +
+              special.map((x) => opt(x[0], x[1] + " (" + x[2].length + " từ)")).join("") +
+              [...groups].map(([t, a]) => opt(t, t + " (" + a.filter((v) => state.mastered[v.id]).length + "/" + a.length + " đã thuộc)")).join("") +
+            '</select></div>' +
+            '<div style="margin-bottom:10px;"><span ' + lbl + '>Dạng bài (chạm để bật / tắt)</span><div style="display:flex;flex-wrap:wrap;gap:6px;" id="topicKinds">' +
+              kinds.map((k) => '<button type="button" class="chip ' + (topicPrefs.kinds.has(k.id) ? "active" : "") + '" aria-pressed="' + topicPrefs.kinds.has(k.id) + '" data-kind="' + k.id + '">' + k.label + '</button>').join("") +
+            '</div></div>' +
+            '<div style="margin-bottom:14px;"><label for="topicCount" ' + lbl + '>Số câu mỗi lượt</label><select id="topicCount">' +
+              [10, 15, 20].map((n) => '<option value="' + n + '"' + (topicPrefs.count === n ? " selected" : "") + '>' + n + ' câu</option>').join("") +
+            '</select></div>' +
+            '<button type="button" class="btn btn-green" id="startTopicBtn" style="width:100%;">🎯 Bắt đầu ôn (+25 XP)</button>' +
+          '</div>';
+        document.getElementById("topicScope").addEventListener("change", (e) => { topicPrefs.scope = e.target.value; });
+        document.getElementById("topicCount").addEventListener("change", (e) => { topicPrefs.count = parseInt(e.target.value, 10); });
+        document.getElementById("topicKinds").addEventListener("click", (e) => {
+          const b = e.target.closest(".chip");
+          if (!b) return;
+          const id = b.dataset.kind;
+          if (topicPrefs.kinds.has(id)) topicPrefs.kinds.delete(id); else topicPrefs.kinds.add(id);
+          b.classList.toggle("active", topicPrefs.kinds.has(id));
+          b.setAttribute("aria-pressed", topicPrefs.kinds.has(id));
+        });
+        document.getElementById("startTopicBtn").addEventListener("click", () => {
+          const chosen = kinds.filter((k) => topicPrefs.kinds.has(k.id)).map((k) => k.id);
+          if (!chosen.length) { showToast("Hãy bật ít nhất một dạng bài"); return; }
+          const pool = poolOf(topicPrefs.scope);
+          if (!pool.length) { showToast("Chưa có từ nào trong nhóm này"); return; }
+          const queue = buildMixedExercises(pool, ds.vocab, chosen, topicPrefs.count);
+          if (!queue.length) { showToast("Dạng bài này chưa hợp với các từ đã chọn, hãy bật thêm dạng khác"); return; }
+          const sp = special.find((x) => x[0] === topicPrefs.scope);
+          runState = {
+            lessonId: null, title: "🎯 " + (sp ? sp[1] : topicPrefs.scope), xpReward: 25, queue, idx: 0, totalInitial: queue.length,
+            correctCount: 0, answeredCount: 0, combo: 0, timerId: null, passedItemIds: new Set(), failedItemIds: new Set()
+          };
+          document.getElementById("lessonRunner").classList.add("open");
+          if (window.HANUI_MASCOT_EVENT) window.HANUI_MASCOT_EVENT("layout");
+          renderRunnerStep();
+        });
       }
 
       function buildAlphaExercises(ds, kind) {
@@ -2649,6 +2878,80 @@ body.dark-mode .hanui-method-sec {
           return;
         }
 
+        // 1B. CHỌN ĐÁP ÁN DÙNG CHUNG (điền từ, nghe câu, đúng/sai, thanh điệu)
+        if (ex.type === "choice") {
+          body.innerHTML =
+            '<div class="q-kind-label">' + ex.label + '</div>' +
+            '<h2 class="q-title">' + ex.title + '</h2>' +
+            (ex.promptHtml ? '<div class="intro-card" style="padding:14px;">' + ex.promptHtml + '</div>' : '') +
+            (ex.say ? '<div class="audio-prompt-box"><button type="button" class="big-speak-btn" id="qSpkBtn">🔊</button><button type="button" class="slow-speak-btn" id="qSlowBtn" title="Nghe chậm">🐢</button></div>' : '') +
+            '<div class="choice-grid" id="qChoices">' +
+              ex.options.map((o, idx) => '<button type="button" class="choice-tile" data-idx="' + idx + '"><span class="' + (ex.cls || "") + '" style="font-size:16px;">' + o.text + '</span></button>').join("") +
+            '</div>';
+          if (ex.say) {
+            speak(ex.say, state.lang);
+            document.getElementById("qSpkBtn").addEventListener("click", () => speak(ex.say, state.lang));
+            document.getElementById("qSlowBtn").addEventListener("click", () => speak(ex.say, state.lang, 0.72));
+          }
+          let sel = -1;
+          footerInner.innerHTML = '<button type="button" class="btn btn-green" style="width:100%;" id="qCheckBtn" disabled>KIỂM TRA</button>';
+          const checkBtn = document.getElementById("qCheckBtn");
+          const tiles = body.querySelectorAll(".choice-tile");
+          tiles.forEach((tile, i) => tile.addEventListener("click", () => {
+            tiles.forEach((t) => t.classList.remove("selected"));
+            tile.classList.add("selected");
+            sel = i;
+            checkBtn.disabled = false;
+          }));
+          checkBtn.addEventListener("click", () => {
+            if (sel < 0) return;
+            const ok = !!ex.options[sel].ok;
+            tiles.forEach((t, i) => {
+              t.style.pointerEvents = "none";
+              if (ex.options[i].ok) t.classList.add("right");
+              else if (i === sel) t.classList.add("wrong");
+            });
+            if (ex.sayAfter) speak(ex.sayAfter, state.lang);
+            // Câu đúng/sai dễ đoán mò nên không tự tính là đã thuộc từ
+            const had = runState.passedItemIds.has(ex.item.id);
+            recordAnswer(ex.item, ok);
+            if (ex.weak && !had) runState.passedItemIds.delete(ex.item.id);
+            showRunnerFeedback(ok, ex.hint);
+          });
+          return;
+        }
+
+        // 1C. NGHE RỒI GÕ LẠI
+        if (ex.type === "listen_type") {
+          const tip = { zh: "Gõ chữ Hán hoặc pinyin không dấu", en: "Gõ từ tiếng Anh", ko: "Gõ Hangul hoặc phiên âm Latinh", ja: "Gõ Kana hoặc romaji" }[state.lang];
+          const sayTxt = wordParts(ex.item.word)[0];
+          let submitted = false;
+          body.innerHTML =
+            '<div class="q-kind-label">✏️ Nghe rồi gõ lại</div>' +
+            '<h2 class="q-title">Bạn nghe thấy từ nào?</h2>' +
+            '<div class="audio-prompt-box"><button type="button" class="big-speak-btn" id="qSpkBtn">🔊</button><button type="button" class="slow-speak-btn" id="qSlowBtn" title="Nghe chậm">🐢</button></div>' +
+            '<form id="typeForm"><input type="text" class="type-big-input" id="typeAnswerInput" placeholder="' + tip + '" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" /></form>';
+          footerInner.innerHTML = '<button type="button" class="btn btn-blue" style="width:100%;" id="typeSubmitBtn">NỘP BÀI</button>';
+          const inp = document.getElementById("typeAnswerInput");
+          speak(sayTxt, state.lang);
+          document.getElementById("qSpkBtn").addEventListener("click", () => speak(sayTxt, state.lang));
+          document.getElementById("qSlowBtn").addEventListener("click", () => speak(sayTxt, state.lang, 0.72));
+          setTimeout(() => inp.focus(), 120);
+          const submitHeard = () => {
+            if (submitted) return;
+            const val = inp.value.trim();
+            if (!val) { showToast("Hãy gõ từ bạn nghe được trước khi nộp"); return; }
+            submitted = true;
+            inp.disabled = true;
+            const ok = matchDictation(val, ex.item, DATASETS[state.lang].vocab);
+            recordAnswer(ex.item, ok);
+            showRunnerFeedback(ok, ex.item.word + " (" + ex.item.phonetic + ") = " + ex.item.vi);
+          };
+          document.getElementById("typeForm").addEventListener("submit", (e) => { e.preventDefault(); submitHeard(); });
+          document.getElementById("typeSubmitBtn").addEventListener("click", submitHeard);
+          return;
+        }
+
         // 2. LISTEN -> PICK MEANING or ALPHA WORD
         if (ex.type === "listen_meaning" || ex.type === "listen_word_alpha") {
           const isAlpha = ex.type === "listen_word_alpha";
@@ -2935,6 +3238,8 @@ body.dark-mode .hanui-method-sec {
         document.getElementById("revMainPane").style.display = revSub === "srs" ? "block" : "none";
         document.getElementById("revTypeZhPane").style.display = revSub === "typezh" ? "block" : "none";
         document.getElementById("revTypeViPane").style.display = revSub === "typevi" ? "block" : "none";
+        document.getElementById("revTopicPane").style.display = revSub === "topic" ? "block" : "none";
+        if (revSub === "topic") renderTopicPane();
         const rdPane = document.getElementById("revReadingPane");
         if (rdPane) {
           rdPane.style.display = revSub === "reading" ? "block" : "none";

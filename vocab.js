@@ -327,6 +327,78 @@ window.APP_ZH_LESSONS = [
     "title": "Bài 41: Xã hội, Công nghệ & Tư duy (B2)",
     "short": "Bài 41 (B2)",
     "count": 10
+  },
+  {
+    "id": "ZH-L42",
+    "num": 42,
+    "level": "A2",
+    "title": "Bài 42: Gia đình, Con người & Nghề nghiệp (Mở rộng)",
+    "short": "Bài 42 (A2)",
+    "count": 12
+  },
+  {
+    "id": "ZH-L43",
+    "num": 43,
+    "level": "A2",
+    "title": "Bài 43: Đồ ăn, Thức uống & Hương vị (Mở rộng)",
+    "short": "Bài 43 (A2)",
+    "count": 12
+  },
+  {
+    "id": "ZH-L44",
+    "num": 44,
+    "level": "A2",
+    "title": "Bài 44: Đồ dùng & Quần áo (Mở rộng)",
+    "short": "Bài 44 (A2)",
+    "count": 12
+  },
+  {
+    "id": "ZH-L45",
+    "num": 45,
+    "level": "A2",
+    "title": "Bài 45: Sức khỏe & Khám bệnh (Mở rộng)",
+    "short": "Bài 45 (A2)",
+    "count": 12
+  },
+  {
+    "id": "ZH-L46",
+    "num": 46,
+    "level": "A2",
+    "title": "Bài 46: Sân bay & Khách sạn",
+    "short": "Bài 46 (A2)",
+    "count": 12
+  },
+  {
+    "id": "ZH-L47",
+    "num": 47,
+    "level": "A2",
+    "title": "Bài 47: Ngân hàng, Bưu điện & Giấy tờ",
+    "short": "Bài 47 (A2)",
+    "count": 12
+  },
+  {
+    "id": "ZH-L48",
+    "num": 48,
+    "level": "A2",
+    "title": "Bài 48: Công nghệ & Mạng xã hội",
+    "short": "Bài 48 (A2)",
+    "count": 12
+  },
+  {
+    "id": "ZH-L49",
+    "num": 49,
+    "level": "A2",
+    "title": "Bài 49: Công trường & Ngành điện",
+    "short": "Bài 49 (A2)",
+    "count": 12
+  },
+  {
+    "id": "ZH-L50",
+    "num": 50,
+    "level": "A2",
+    "title": "Bài 50: Tính cách & Cảm xúc",
+    "short": "Bài 50 (A2)",
+    "count": 12
   }
 ];
 window.APP_VOCAB = [
@@ -16962,6 +17034,2166 @@ window.APP_VOCAB = [
       "突破。"
     ],
     "exVi": "Nghiên cứu này đã đạt được bước đột phá lớn trong y học."
+  },
+  {
+    "id": "A2-319",
+    "level": "A2",
+    "num": 319,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "鄰居",
+    "py": "línjū",
+    "pos": "Dt",
+    "vi": "Hàng xóm",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "我的鄰居都很熱情。",
+    "exPy": "Wǒ de línjū dōu hěn rèqíng.",
+    "chunks": [
+      "我的鄰居",
+      "都很",
+      "熱情。"
+    ],
+    "exVi": "Hàng xóm của tôi đều rất nhiệt tình."
+  },
+  {
+    "id": "A2-320",
+    "level": "A2",
+    "num": 320,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "叔叔",
+    "py": "shúshu",
+    "pos": "Dt",
+    "vi": "Chú",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "我叔叔在河內開餐廳。",
+    "exPy": "Wǒ shúshu zài Hénèi kāi cāntīng.",
+    "chunks": [
+      "我叔叔",
+      "在河內",
+      "開餐廳。"
+    ],
+    "exVi": "Chú tôi mở nhà hàng ở Hà Nội."
+  },
+  {
+    "id": "A2-321",
+    "level": "A2",
+    "num": 321,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "阿姨",
+    "py": "āyí",
+    "pos": "Dt",
+    "vi": "Cô, dì",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "阿姨做的菜很好吃。",
+    "exPy": "Āyí zuò de cài hěn hǎochī.",
+    "chunks": [
+      "阿姨",
+      "做的菜",
+      "很好吃。"
+    ],
+    "exVi": "Món dì nấu rất ngon."
+  },
+  {
+    "id": "A2-322",
+    "level": "A2",
+    "num": 322,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "丈夫",
+    "py": "zhàngfu",
+    "pos": "Dt",
+    "vi": "Chồng",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "她的丈夫是工程師。",
+    "exPy": "Tā de zhàngfu shì gōngchéngshī.",
+    "chunks": [
+      "她的丈夫",
+      "是",
+      "工程師。"
+    ],
+    "exVi": "Chồng cô ấy là kỹ sư."
+  },
+  {
+    "id": "A2-323",
+    "level": "A2",
+    "num": 323,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "妻子",
+    "py": "qīzi",
+    "pos": "Dt",
+    "vi": "Vợ",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "他和妻子一起去買菜。",
+    "exPy": "Tā hé qīzi yìqǐ qù mǎi cài.",
+    "chunks": [
+      "他和妻子",
+      "一起",
+      "去買菜。"
+    ],
+    "exVi": "Anh ấy cùng vợ đi mua thức ăn."
+  },
+  {
+    "id": "A2-324",
+    "level": "A2",
+    "num": 324,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "父母",
+    "py": "fùmǔ",
+    "pos": "Dt",
+    "vi": "Bố mẹ",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "我每個星期都打電話給父母。",
+    "exPy": "Wǒ měi ge xīngqí dōu dǎ diànhuà gěi fùmǔ.",
+    "chunks": [
+      "我每個星期",
+      "都打電話",
+      "給父母。"
+    ],
+    "exVi": "Tuần nào tôi cũng gọi điện cho bố mẹ."
+  },
+  {
+    "id": "A2-325",
+    "level": "A2",
+    "num": 325,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "親戚",
+    "py": "qīnqi",
+    "pos": "Dt",
+    "vi": "Họ hàng",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "過年的時候，親戚都來我家。",
+    "exPy": "Guònián de shíhou, qīnqi dōu lái wǒ jiā.",
+    "chunks": [
+      "過年的時候，",
+      "親戚",
+      "都來我家。"
+    ],
+    "exVi": "Dịp Tết, họ hàng đều đến nhà tôi."
+  },
+  {
+    "id": "A2-326",
+    "level": "A2",
+    "num": 326,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "嬰兒",
+    "py": "yīng'ér",
+    "pos": "Dt",
+    "vi": "Em bé sơ sinh",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "那個嬰兒正在睡覺。",
+    "exPy": "Nà ge yīng'ér zhèngzài shuìjiào.",
+    "chunks": [
+      "那個嬰兒",
+      "正在",
+      "睡覺。"
+    ],
+    "exVi": "Em bé đó đang ngủ."
+  },
+  {
+    "id": "A2-327",
+    "level": "A2",
+    "num": 327,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "律師",
+    "py": "lǜshī",
+    "pos": "Dt",
+    "vi": "Luật sư",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "你應該先問問律師。",
+    "exPy": "Nǐ yīnggāi xiān wènwen lǜshī.",
+    "chunks": [
+      "你應該",
+      "先問問",
+      "律師。"
+    ],
+    "exVi": "Bạn nên hỏi luật sư trước."
+  },
+  {
+    "id": "A2-328",
+    "level": "A2",
+    "num": 328,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "記者",
+    "py": "jìzhě",
+    "pos": "Dt",
+    "vi": "Phóng viên, nhà báo",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "記者正在介紹這個活動。",
+    "exPy": "Jìzhě zhèngzài jièshào zhè ge huódòng.",
+    "chunks": [
+      "記者",
+      "正在介紹",
+      "這個活動。"
+    ],
+    "exVi": "Phóng viên đang giới thiệu hoạt động này."
+  },
+  {
+    "id": "A2-329",
+    "level": "A2",
+    "num": 329,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "廚師",
+    "py": "chúshī",
+    "pos": "Dt",
+    "vi": "Đầu bếp",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "這家餐廳的廚師很有名。",
+    "exPy": "Zhè jiā cāntīng de chúshī hěn yǒumíng.",
+    "chunks": [
+      "這家餐廳的",
+      "廚師",
+      "很有名。"
+    ],
+    "exVi": "Đầu bếp của nhà hàng này rất nổi tiếng."
+  },
+  {
+    "id": "A2-330",
+    "level": "A2",
+    "num": 330,
+    "topic": "Chủ đề 4: Gia đình, Con người & Nghề nghiệp",
+    "zh": "農夫",
+    "py": "nóngfū",
+    "pos": "Dt",
+    "vi": "Nông dân",
+    "lesson": "ZH-L42",
+    "lessonNum": 42,
+    "exZh": "農夫每天很早起床。",
+    "exPy": "Nóngfū měitiān hěn zǎo qǐchuáng.",
+    "chunks": [
+      "農夫",
+      "每天",
+      "很早起床。"
+    ],
+    "exVi": "Người nông dân ngày nào cũng dậy rất sớm."
+  },
+  {
+    "id": "A2-331",
+    "level": "A2",
+    "num": 331,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "火鍋",
+    "py": "huǒguō",
+    "pos": "Dt",
+    "vi": "Lẩu",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "冬天吃火鍋最舒服。",
+    "exPy": "Dōngtiān chī huǒguō zuì shūfu.",
+    "chunks": [
+      "冬天",
+      "吃火鍋",
+      "最舒服。"
+    ],
+    "exVi": "Mùa đông ăn lẩu là thích nhất."
+  },
+  {
+    "id": "A2-332",
+    "level": "A2",
+    "num": 332,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "炒飯",
+    "py": "chǎofàn",
+    "pos": "Dt",
+    "vi": "Cơm rang, cơm chiên",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "請給我一盤雞肉炒飯。",
+    "exPy": "Qǐng gěi wǒ yì pán jīròu chǎofàn.",
+    "chunks": [
+      "請給我",
+      "一盤",
+      "雞肉炒飯。"
+    ],
+    "exVi": "Cho tôi một đĩa cơm rang gà."
+  },
+  {
+    "id": "A2-333",
+    "level": "A2",
+    "num": 333,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "珍珠奶茶",
+    "py": "zhēnzhū nǎichá",
+    "pos": "Dt",
+    "vi": "Trà sữa trân châu",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "我想喝一杯珍珠奶茶。",
+    "exPy": "Wǒ xiǎng hē yì bēi zhēnzhū nǎichá.",
+    "chunks": [
+      "我想喝",
+      "一杯",
+      "珍珠奶茶。"
+    ],
+    "exVi": "Tôi muốn uống một cốc trà sữa trân châu."
+  },
+  {
+    "id": "A2-334",
+    "level": "A2",
+    "num": 334,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "臭豆腐",
+    "py": "chòudòufu",
+    "pos": "Dt",
+    "vi": "Đậu phụ thối",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "你敢吃夜市的臭豆腐嗎？",
+    "exPy": "Nǐ gǎn chī yèshì de chòudòufu ma?",
+    "chunks": [
+      "你敢吃",
+      "夜市的",
+      "臭豆腐嗎？"
+    ],
+    "exVi": "Bạn có dám ăn đậu phụ thối ở chợ đêm không?"
+  },
+  {
+    "id": "A2-335",
+    "level": "A2",
+    "num": 335,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "海鮮",
+    "py": "hǎixiān",
+    "pos": "Dt",
+    "vi": "Hải sản",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "這裡的海鮮又新鮮又便宜。",
+    "exPy": "Zhèlǐ de hǎixiān yòu xīnxiān yòu piányí.",
+    "chunks": [
+      "這裡的海鮮",
+      "又新鮮",
+      "又便宜。"
+    ],
+    "exVi": "Hải sản ở đây vừa tươi vừa rẻ."
+  },
+  {
+    "id": "A2-336",
+    "level": "A2",
+    "num": 336,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "葡萄",
+    "py": "pútáo",
+    "pos": "Dt",
+    "vi": "Quả nho",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "這些葡萄一公斤多少錢？",
+    "exPy": "Zhèxiē pútáo yì gōngjīn duōshǎo qián?",
+    "chunks": [
+      "這些葡萄",
+      "一公斤",
+      "多少錢？"
+    ],
+    "exVi": "Chỗ nho này bao nhiêu tiền một cân?"
+  },
+  {
+    "id": "A2-337",
+    "level": "A2",
+    "num": 337,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "芒果",
+    "py": "mángguǒ",
+    "pos": "Dt",
+    "vi": "Quả xoài",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "夏天的芒果特別甜。",
+    "exPy": "Xiàtiān de mángguǒ tèbié tián.",
+    "chunks": [
+      "夏天的芒果",
+      "特別",
+      "甜。"
+    ],
+    "exVi": "Xoài mùa hè đặc biệt ngọt."
+  },
+  {
+    "id": "A2-338",
+    "level": "A2",
+    "num": 338,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "草莓",
+    "py": "cǎoméi",
+    "pos": "Dt",
+    "vi": "Dâu tây",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "她買了一個草莓蛋糕。",
+    "exPy": "Tā mǎi le yí ge cǎoméi dàngāo.",
+    "chunks": [
+      "她買了",
+      "一個",
+      "草莓蛋糕。"
+    ],
+    "exVi": "Cô ấy mua một chiếc bánh kem dâu tây."
+  },
+  {
+    "id": "A2-339",
+    "level": "A2",
+    "num": 339,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "湯匙",
+    "py": "tāngchí",
+    "pos": "Dt",
+    "vi": "Cái thìa, muỗng",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "請再給我一支湯匙。",
+    "exPy": "Qǐng zài gěi wǒ yì zhī tāngchí.",
+    "chunks": [
+      "請再給我",
+      "一支",
+      "湯匙。"
+    ],
+    "exVi": "Cho tôi thêm một cái thìa."
+  },
+  {
+    "id": "A2-340",
+    "level": "A2",
+    "num": 340,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "醬油",
+    "py": "jiàngyóu",
+    "pos": "Dt",
+    "vi": "Xì dầu, nước tương",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "這道菜要加一點醬油。",
+    "exPy": "Zhè dào cài yào jiā yìdiǎn jiàngyóu.",
+    "chunks": [
+      "這道菜",
+      "要加",
+      "一點醬油。"
+    ],
+    "exVi": "Món này cần cho thêm chút xì dầu."
+  },
+  {
+    "id": "A2-341",
+    "level": "A2",
+    "num": 341,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "素食",
+    "py": "sùshí",
+    "pos": "Dt",
+    "vi": "Đồ chay",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "請問，你們有素食嗎？",
+    "exPy": "Qǐngwèn, nǐmen yǒu sùshí ma?",
+    "chunks": [
+      "請問，",
+      "你們有",
+      "素食嗎？"
+    ],
+    "exVi": "Xin hỏi, quán mình có đồ chay không?"
+  },
+  {
+    "id": "A2-342",
+    "level": "A2",
+    "num": 342,
+    "topic": "Chủ đề 6: Đồ ăn, Thức uống & Hương vị",
+    "zh": "餅乾",
+    "py": "bǐnggān",
+    "pos": "Dt",
+    "vi": "Bánh quy",
+    "lesson": "ZH-L43",
+    "lessonNum": 43,
+    "exZh": "孩子們都喜歡吃餅乾。",
+    "exPy": "Háizimen dōu xǐhuān chī bǐnggān.",
+    "chunks": [
+      "孩子們",
+      "都喜歡",
+      "吃餅乾。"
+    ],
+    "exVi": "Bọn trẻ đều thích ăn bánh quy."
+  },
+  {
+    "id": "A2-343",
+    "level": "A2",
+    "num": 343,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "口罩",
+    "py": "kǒuzhào",
+    "pos": "Dt",
+    "vi": "Khẩu trang",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "感冒的時候請戴口罩。",
+    "exPy": "Gǎnmào de shíhou qǐng dài kǒuzhào.",
+    "chunks": [
+      "感冒的時候",
+      "請戴",
+      "口罩。"
+    ],
+    "exVi": "Khi bị cảm, xin hãy đeo khẩu trang."
+  },
+  {
+    "id": "A2-344",
+    "level": "A2",
+    "num": 344,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "充電器",
+    "py": "chōngdiànqì",
+    "pos": "Dt",
+    "vi": "Cục sạc, bộ sạc",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "我忘了帶手機充電器。",
+    "exPy": "Wǒ wàng le dài shǒujī chōngdiànqì.",
+    "chunks": [
+      "我忘了",
+      "帶手機",
+      "充電器。"
+    ],
+    "exVi": "Tôi quên mang sạc điện thoại."
+  },
+  {
+    "id": "A2-345",
+    "level": "A2",
+    "num": 345,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "耳機",
+    "py": "ěrjī",
+    "pos": "Dt",
+    "vi": "Tai nghe",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "他坐捷運時常常戴耳機。",
+    "exPy": "Tā zuò jiéyùn shí chángcháng dài ěrjī.",
+    "chunks": [
+      "他坐捷運時",
+      "常常",
+      "戴耳機。"
+    ],
+    "exVi": "Khi đi tàu điện, anh ấy thường đeo tai nghe."
+  },
+  {
+    "id": "A2-346",
+    "level": "A2",
+    "num": 346,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "錢包",
+    "py": "qiánbāo",
+    "pos": "Dt",
+    "vi": "Ví tiền",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "我的錢包不見了，怎麼辦？",
+    "exPy": "Wǒ de qiánbāo bú jiàn le, zěnme bàn?",
+    "chunks": [
+      "我的錢包",
+      "不見了，",
+      "怎麼辦？"
+    ],
+    "exVi": "Ví của tôi mất rồi, làm sao đây?"
+  },
+  {
+    "id": "A2-347",
+    "level": "A2",
+    "num": 347,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "手套",
+    "py": "shǒutào",
+    "pos": "Dt",
+    "vi": "Găng tay",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "工作的時候要戴手套。",
+    "exPy": "Gōngzuò de shíhou yào dài shǒutào.",
+    "chunks": [
+      "工作的時候",
+      "要戴",
+      "手套。"
+    ],
+    "exVi": "Khi làm việc phải đeo găng tay."
+  },
+  {
+    "id": "A2-348",
+    "level": "A2",
+    "num": 348,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "圍巾",
+    "py": "wéijīn",
+    "pos": "Dt",
+    "vi": "Khăn quàng cổ",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "外面很冷，戴上圍巾吧。",
+    "exPy": "Wàimiàn hěn lěng, dài shàng wéijīn ba.",
+    "chunks": [
+      "外面很冷，",
+      "戴上",
+      "圍巾吧。"
+    ],
+    "exVi": "Bên ngoài lạnh lắm, quàng khăn vào đi."
+  },
+  {
+    "id": "A2-349",
+    "level": "A2",
+    "num": 349,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "枕頭",
+    "py": "zhěntou",
+    "pos": "Dt",
+    "vi": "Cái gối",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "這個枕頭太高了，我睡不好。",
+    "exPy": "Zhè ge zhěntou tài gāo le, wǒ shuì bù hǎo.",
+    "chunks": [
+      "這個枕頭",
+      "太高了，",
+      "我睡不好。"
+    ],
+    "exVi": "Cái gối này cao quá, tôi ngủ không ngon."
+  },
+  {
+    "id": "A2-350",
+    "level": "A2",
+    "num": 350,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "棉被",
+    "py": "miánbèi",
+    "pos": "Dt",
+    "vi": "Chăn bông",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "冬天要蓋厚棉被。",
+    "exPy": "Dōngtiān yào gài hòu miánbèi.",
+    "chunks": [
+      "冬天",
+      "要蓋",
+      "厚棉被。"
+    ],
+    "exVi": "Mùa đông phải đắp chăn bông dày."
+  },
+  {
+    "id": "A2-351",
+    "level": "A2",
+    "num": 351,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "垃圾桶",
+    "py": "lèsètǒng",
+    "pos": "Dt",
+    "vi": "Thùng rác (Đài Loan đọc lèsè)",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "請把紙杯丟到垃圾桶裡。",
+    "exPy": "Qǐng bǎ zhǐbēi diū dào lèsètǒng lǐ.",
+    "chunks": [
+      "請把紙杯",
+      "丟到",
+      "垃圾桶裡。"
+    ],
+    "exVi": "Hãy vứt cốc giấy vào thùng rác."
+  },
+  {
+    "id": "A2-352",
+    "level": "A2",
+    "num": 352,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "剪刀",
+    "py": "jiǎndāo",
+    "pos": "Dt",
+    "vi": "Cái kéo",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "可以借我一把剪刀嗎？",
+    "exPy": "Kěyǐ jiè wǒ yì bǎ jiǎndāo ma?",
+    "chunks": [
+      "可以借我",
+      "一把",
+      "剪刀嗎？"
+    ],
+    "exVi": "Cho tôi mượn một cái kéo được không?"
+  },
+  {
+    "id": "A2-353",
+    "level": "A2",
+    "num": 353,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "行動電源",
+    "py": "xíngdòng diànyuán",
+    "pos": "Dt",
+    "vi": "Sạc dự phòng",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "去旅行別忘了帶行動電源。",
+    "exPy": "Qù lǚxíng bié wàng le dài xíngdòng diànyuán.",
+    "chunks": [
+      "去旅行",
+      "別忘了帶",
+      "行動電源。"
+    ],
+    "exVi": "Đi du lịch đừng quên mang sạc dự phòng."
+  },
+  {
+    "id": "A2-354",
+    "level": "A2",
+    "num": 354,
+    "topic": "Chủ đề 7: Đồ dùng, Quần áo & Phương tiện",
+    "zh": "沙發",
+    "py": "shāfā",
+    "pos": "Dt",
+    "vi": "Ghế sofa",
+    "lesson": "ZH-L44",
+    "lessonNum": 44,
+    "exZh": "他坐在沙發上看電視。",
+    "exPy": "Tā zuò zài shāfā shàng kàn diànshì.",
+    "chunks": [
+      "他坐在",
+      "沙發上",
+      "看電視。"
+    ],
+    "exVi": "Anh ấy ngồi trên sofa xem tivi."
+  },
+  {
+    "id": "A2-355",
+    "level": "A2",
+    "num": 355,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "過敏",
+    "py": "guòmǐn",
+    "pos": "Đgt",
+    "vi": "Dị ứng",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "我對海鮮過敏。",
+    "exPy": "Wǒ duì hǎixiān guòmǐn.",
+    "chunks": [
+      "我對",
+      "海鮮",
+      "過敏。"
+    ],
+    "exVi": "Tôi bị dị ứng hải sản."
+  },
+  {
+    "id": "A2-356",
+    "level": "A2",
+    "num": 356,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "受傷",
+    "py": "shòushāng",
+    "pos": "Đgt",
+    "vi": "Bị thương",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "他打籃球的時候受傷了。",
+    "exPy": "Tā dǎ lánqiú de shíhou shòushāng le.",
+    "chunks": [
+      "他打籃球",
+      "的時候",
+      "受傷了。"
+    ],
+    "exVi": "Anh ấy bị thương khi chơi bóng rổ."
+  },
+  {
+    "id": "A2-357",
+    "level": "A2",
+    "num": 357,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "流鼻水",
+    "py": "liú bíshuǐ",
+    "pos": "Cụm",
+    "vi": "Chảy nước mũi",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "我從昨天開始一直流鼻水。",
+    "exPy": "Wǒ cóng zuótiān kāishǐ yìzhí liú bíshuǐ.",
+    "chunks": [
+      "我從昨天開始",
+      "一直",
+      "流鼻水。"
+    ],
+    "exVi": "Tôi bị chảy nước mũi suốt từ hôm qua."
+  },
+  {
+    "id": "A2-358",
+    "level": "A2",
+    "num": 358,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "頭暈",
+    "py": "tóuyūn",
+    "pos": "Tt",
+    "vi": "Chóng mặt",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "我今天有點頭暈。",
+    "exPy": "Wǒ jīntiān yǒudiǎn tóuyūn.",
+    "chunks": [
+      "我今天",
+      "有點",
+      "頭暈。"
+    ],
+    "exVi": "Hôm nay tôi hơi chóng mặt."
+  },
+  {
+    "id": "A2-359",
+    "level": "A2",
+    "num": 359,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "住院",
+    "py": "zhùyuàn",
+    "pos": "Đgt",
+    "vi": "Nằm viện",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "醫生說他要住院三天。",
+    "exPy": "Yīshēng shuō tā yào zhùyuàn sān tiān.",
+    "chunks": [
+      "醫生說",
+      "他要",
+      "住院三天。"
+    ],
+    "exVi": "Bác sĩ nói anh ấy phải nằm viện ba ngày."
+  },
+  {
+    "id": "A2-360",
+    "level": "A2",
+    "num": 360,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "打針",
+    "py": "dǎzhēn",
+    "pos": "Đgt",
+    "vi": "Tiêm",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "很多小孩都怕打針。",
+    "exPy": "Hěn duō xiǎohái dōu pà dǎzhēn.",
+    "chunks": [
+      "很多小孩",
+      "都怕",
+      "打針。"
+    ],
+    "exVi": "Nhiều trẻ con đều sợ tiêm."
+  },
+  {
+    "id": "A2-361",
+    "level": "A2",
+    "num": 361,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "藥局",
+    "py": "yàojú",
+    "pos": "Dt",
+    "vi": "Hiệu thuốc",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "請問，附近有藥局嗎？",
+    "exPy": "Qǐngwèn, fùjìn yǒu yàojú ma?",
+    "chunks": [
+      "請問，",
+      "附近有",
+      "藥局嗎？"
+    ],
+    "exVi": "Xin hỏi, gần đây có hiệu thuốc không?"
+  },
+  {
+    "id": "A2-362",
+    "level": "A2",
+    "num": 362,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "掛號",
+    "py": "guàhào",
+    "pos": "Đgt",
+    "vi": "Đăng ký khám bệnh, lấy số",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "看病以前要先掛號。",
+    "exPy": "Kànbìng yǐqián yào xiān guàhào.",
+    "chunks": [
+      "看病以前",
+      "要先",
+      "掛號。"
+    ],
+    "exVi": "Trước khi khám bệnh phải đăng ký lấy số."
+  },
+  {
+    "id": "A2-363",
+    "level": "A2",
+    "num": 363,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "急診",
+    "py": "jízhěn",
+    "pos": "Dt",
+    "vi": "Cấp cứu",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "他半夜發燒，去醫院看急診。",
+    "exPy": "Tā bànyè fāshāo, qù yīyuàn kàn jízhěn.",
+    "chunks": [
+      "他半夜發燒，",
+      "去醫院",
+      "看急診。"
+    ],
+    "exVi": "Nửa đêm anh ấy bị sốt, phải đến viện khám cấp cứu."
+  },
+  {
+    "id": "A2-364",
+    "level": "A2",
+    "num": 364,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "減肥",
+    "py": "jiǎnféi",
+    "pos": "Đgt",
+    "vi": "Giảm cân",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "她為了減肥，每天都跑步。",
+    "exPy": "Tā wèile jiǎnféi, měitiān dōu pǎobù.",
+    "chunks": [
+      "她為了減肥，",
+      "每天",
+      "都跑步。"
+    ],
+    "exVi": "Để giảm cân, ngày nào cô ấy cũng chạy bộ."
+  },
+  {
+    "id": "A2-365",
+    "level": "A2",
+    "num": 365,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "睡眠",
+    "py": "shuìmián",
+    "pos": "Dt",
+    "vi": "Giấc ngủ",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "睡眠不夠對身體不好。",
+    "exPy": "Shuìmián bú gòu duì shēntǐ bù hǎo.",
+    "chunks": [
+      "睡眠不夠",
+      "對身體",
+      "不好。"
+    ],
+    "exVi": "Ngủ không đủ giấc thì không tốt cho sức khỏe."
+  },
+  {
+    "id": "A2-366",
+    "level": "A2",
+    "num": 366,
+    "topic": "Chủ đề 14: Sức khỏe, Cơ thể, Thời tiết & Thiên nhiên",
+    "zh": "皮膚",
+    "py": "pífū",
+    "pos": "Dt",
+    "vi": "Da",
+    "lesson": "ZH-L45",
+    "lessonNum": 45,
+    "exZh": "冬天的時候，我的皮膚很乾。",
+    "exPy": "Dōngtiān de shíhou, wǒ de pífū hěn gān.",
+    "chunks": [
+      "冬天的時候，",
+      "我的皮膚",
+      "很乾。"
+    ],
+    "exVi": "Vào mùa đông, da tôi rất khô."
+  },
+  {
+    "id": "A2-367",
+    "level": "A2",
+    "num": 367,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "航班",
+    "py": "hángbān",
+    "pos": "Dt",
+    "vi": "Chuyến bay",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "去台北的航班幾點起飛？",
+    "exPy": "Qù Táiběi de hángbān jǐ diǎn qǐfēi?",
+    "chunks": [
+      "去台北的",
+      "航班",
+      "幾點起飛？"
+    ],
+    "exVi": "Chuyến bay đi Đài Bắc mấy giờ cất cánh?"
+  },
+  {
+    "id": "A2-368",
+    "level": "A2",
+    "num": 368,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "登機證",
+    "py": "dēngjīzhèng",
+    "pos": "Dt",
+    "vi": "Thẻ lên máy bay",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "請給我看您的登機證。",
+    "exPy": "Qǐng gěi wǒ kàn nín de dēngjīzhèng.",
+    "chunks": [
+      "請給我看",
+      "您的",
+      "登機證。"
+    ],
+    "exVi": "Cho tôi xem thẻ lên máy bay của ngài."
+  },
+  {
+    "id": "A2-369",
+    "level": "A2",
+    "num": 369,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "登機門",
+    "py": "dēngjīmén",
+    "pos": "Dt",
+    "vi": "Cửa lên máy bay",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "登機門在二樓右邊。",
+    "exPy": "Dēngjīmén zài èr lóu yòubiān.",
+    "chunks": [
+      "登機門",
+      "在",
+      "二樓右邊。"
+    ],
+    "exVi": "Cửa lên máy bay ở bên phải tầng hai."
+  },
+  {
+    "id": "A2-370",
+    "level": "A2",
+    "num": 370,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "海關",
+    "py": "hǎiguān",
+    "pos": "Dt",
+    "vi": "Hải quan",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "過海關的時候要拿護照。",
+    "exPy": "Guò hǎiguān de shíhou yào ná hùzhào.",
+    "chunks": [
+      "過海關",
+      "的時候",
+      "要拿護照。"
+    ],
+    "exVi": "Khi qua hải quan phải cầm theo hộ chiếu."
+  },
+  {
+    "id": "A2-371",
+    "level": "A2",
+    "num": 371,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "免稅店",
+    "py": "miǎnshuìdiàn",
+    "pos": "Dt",
+    "vi": "Cửa hàng miễn thuế",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "她在免稅店買了很多禮物。",
+    "exPy": "Tā zài miǎnshuìdiàn mǎi le hěn duō lǐwù.",
+    "chunks": [
+      "她在免稅店",
+      "買了",
+      "很多禮物。"
+    ],
+    "exVi": "Cô ấy mua rất nhiều quà ở cửa hàng miễn thuế."
+  },
+  {
+    "id": "A2-372",
+    "level": "A2",
+    "num": 372,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "櫃檯",
+    "py": "guìtái",
+    "pos": "Dt",
+    "vi": "Quầy lễ tân, quầy giao dịch",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "有問題請打電話到櫃檯。",
+    "exPy": "Yǒu wèntí qǐng dǎ diànhuà dào guìtái.",
+    "chunks": [
+      "有問題",
+      "請打電話",
+      "到櫃檯。"
+    ],
+    "exVi": "Có vấn đề gì xin gọi điện xuống quầy lễ tân."
+  },
+  {
+    "id": "A2-373",
+    "level": "A2",
+    "num": 373,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "單人房",
+    "py": "dānrénfáng",
+    "pos": "Dt",
+    "vi": "Phòng đơn",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "我想訂一間單人房。",
+    "exPy": "Wǒ xiǎng dìng yì jiān dānrénfáng.",
+    "chunks": [
+      "我想訂",
+      "一間",
+      "單人房。"
+    ],
+    "exVi": "Tôi muốn đặt một phòng đơn."
+  },
+  {
+    "id": "A2-374",
+    "level": "A2",
+    "num": 374,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "雙人房",
+    "py": "shuāngrénfáng",
+    "pos": "Dt",
+    "vi": "Phòng đôi",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "雙人房一個晚上多少錢？",
+    "exPy": "Shuāngrénfáng yí ge wǎnshàng duōshǎo qián?",
+    "chunks": [
+      "雙人房",
+      "一個晚上",
+      "多少錢？"
+    ],
+    "exVi": "Phòng đôi một đêm bao nhiêu tiền?"
+  },
+  {
+    "id": "A2-375",
+    "level": "A2",
+    "num": 375,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "入住",
+    "py": "rùzhù",
+    "pos": "Đgt",
+    "vi": "Nhận phòng",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "下午三點以後可以入住。",
+    "exPy": "Xiàwǔ sān diǎn yǐhòu kěyǐ rùzhù.",
+    "chunks": [
+      "下午三點",
+      "以後",
+      "可以入住。"
+    ],
+    "exVi": "Sau ba giờ chiều có thể nhận phòng."
+  },
+  {
+    "id": "A2-376",
+    "level": "A2",
+    "num": 376,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "退房",
+    "py": "tuìfáng",
+    "pos": "Đgt",
+    "vi": "Trả phòng",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "明天中午以前要退房。",
+    "exPy": "Míngtiān zhōngwǔ yǐqián yào tuìfáng.",
+    "chunks": [
+      "明天中午",
+      "以前",
+      "要退房。"
+    ],
+    "exVi": "Phải trả phòng trước trưa mai."
+  },
+  {
+    "id": "A2-377",
+    "level": "A2",
+    "num": 377,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "押金",
+    "py": "yājīn",
+    "pos": "Dt",
+    "vi": "Tiền đặt cọc",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "租房子要先付押金。",
+    "exPy": "Zū fángzi yào xiān fù yājīn.",
+    "chunks": [
+      "租房子",
+      "要先付",
+      "押金。"
+    ],
+    "exVi": "Thuê nhà phải trả tiền đặt cọc trước."
+  },
+  {
+    "id": "A2-378",
+    "level": "A2",
+    "num": 378,
+    "topic": "Chủ đề 22: Sân bay & Khách sạn",
+    "zh": "導遊",
+    "py": "dǎoyóu",
+    "pos": "Dt",
+    "vi": "Hướng dẫn viên du lịch",
+    "lesson": "ZH-L46",
+    "lessonNum": 46,
+    "exZh": "我們的導遊會說越南語。",
+    "exPy": "Wǒmen de dǎoyóu huì shuō Yuènányǔ.",
+    "chunks": [
+      "我們的導遊",
+      "會說",
+      "越南語。"
+    ],
+    "exVi": "Hướng dẫn viên của chúng tôi biết nói tiếng Việt."
+  },
+  {
+    "id": "A2-379",
+    "level": "A2",
+    "num": 379,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "帳戶",
+    "py": "zhànghù",
+    "pos": "Dt",
+    "vi": "Tài khoản ngân hàng",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "我想開一個銀行帳戶。",
+    "exPy": "Wǒ xiǎng kāi yí ge yínháng zhànghù.",
+    "chunks": [
+      "我想開",
+      "一個",
+      "銀行帳戶。"
+    ],
+    "exVi": "Tôi muốn mở một tài khoản ngân hàng."
+  },
+  {
+    "id": "A2-380",
+    "level": "A2",
+    "num": 380,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "提款機",
+    "py": "tíkuǎnjī",
+    "pos": "Dt",
+    "vi": "Cây rút tiền, ATM",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "便利商店裡也有提款機。",
+    "exPy": "Biànlì shāngdiàn lǐ yě yǒu tíkuǎnjī.",
+    "chunks": [
+      "便利商店裡",
+      "也有",
+      "提款機。"
+    ],
+    "exVi": "Trong cửa hàng tiện lợi cũng có cây rút tiền."
+  },
+  {
+    "id": "A2-381",
+    "level": "A2",
+    "num": 381,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "匯款",
+    "py": "huìkuǎn",
+    "pos": "Đgt",
+    "vi": "Chuyển khoản",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "他每個月匯款給家人。",
+    "exPy": "Tā měi ge yuè huìkuǎn gěi jiārén.",
+    "chunks": [
+      "他每個月",
+      "匯款",
+      "給家人。"
+    ],
+    "exVi": "Mỗi tháng anh ấy chuyển khoản cho gia đình."
+  },
+  {
+    "id": "A2-382",
+    "level": "A2",
+    "num": 382,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "零錢",
+    "py": "língqián",
+    "pos": "Dt",
+    "vi": "Tiền lẻ",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "不好意思，我沒有零錢。",
+    "exPy": "Bù hǎoyìsi, wǒ méiyǒu língqián.",
+    "chunks": [
+      "不好意思，",
+      "我沒有",
+      "零錢。"
+    ],
+    "exVi": "Xin lỗi, tôi không có tiền lẻ."
+  },
+  {
+    "id": "A2-383",
+    "level": "A2",
+    "num": 383,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "收據",
+    "py": "shōujù",
+    "pos": "Dt",
+    "vi": "Biên lai",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "付錢以後別忘了拿收據。",
+    "exPy": "Fù qián yǐhòu bié wàng le ná shōujù.",
+    "chunks": [
+      "付錢以後",
+      "別忘了",
+      "拿收據。"
+    ],
+    "exVi": "Trả tiền xong đừng quên lấy biên lai."
+  },
+  {
+    "id": "A2-384",
+    "level": "A2",
+    "num": 384,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "發票",
+    "py": "fāpiào",
+    "pos": "Dt",
+    "vi": "Hóa đơn",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "請問，需要開發票嗎？",
+    "exPy": "Qǐngwèn, xūyào kāi fāpiào ma?",
+    "chunks": [
+      "請問，",
+      "需要",
+      "開發票嗎？"
+    ],
+    "exVi": "Xin hỏi, có cần xuất hóa đơn không?"
+  },
+  {
+    "id": "A2-385",
+    "level": "A2",
+    "num": 385,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "簽名",
+    "py": "qiānmíng",
+    "pos": "Đgt",
+    "vi": "Ký tên",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "請在這裡用筆簽名。",
+    "exPy": "Qǐng zài zhèlǐ yòng bǐ qiānmíng.",
+    "chunks": [
+      "請在這裡",
+      "用筆",
+      "簽名。"
+    ],
+    "exVi": "Xin hãy dùng bút ký tên ở đây."
+  },
+  {
+    "id": "A2-386",
+    "level": "A2",
+    "num": 386,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "表格",
+    "py": "biǎogé",
+    "pos": "Dt",
+    "vi": "Mẫu đơn, biểu mẫu",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "這張表格我看不懂。",
+    "exPy": "Zhè zhāng biǎogé wǒ kàn bù dǒng.",
+    "chunks": [
+      "這張表格",
+      "我看",
+      "不懂。"
+    ],
+    "exVi": "Tờ mẫu đơn này tôi đọc không hiểu."
+  },
+  {
+    "id": "A2-387",
+    "level": "A2",
+    "num": 387,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "填寫",
+    "py": "tiánxiě",
+    "pos": "Đgt",
+    "vi": "Điền vào",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "請填寫您的名字和電話。",
+    "exPy": "Qǐng tiánxiě nín de míngzi hé diànhuà.",
+    "chunks": [
+      "請填寫",
+      "您的名字",
+      "和電話。"
+    ],
+    "exVi": "Xin điền tên và số điện thoại của ngài."
+  },
+  {
+    "id": "A2-388",
+    "level": "A2",
+    "num": 388,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "身分證",
+    "py": "shēnfènzhèng",
+    "pos": "Dt",
+    "vi": "Chứng minh thư, căn cước",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "辦手機號碼要帶身分證。",
+    "exPy": "Bàn shǒujī hàomǎ yào dài shēnfènzhèng.",
+    "chunks": [
+      "辦手機號碼",
+      "要帶",
+      "身分證。"
+    ],
+    "exVi": "Làm số điện thoại phải mang căn cước."
+  },
+  {
+    "id": "A2-389",
+    "level": "A2",
+    "num": 389,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "包裹",
+    "py": "bāoguǒ",
+    "pos": "Dt",
+    "vi": "Bưu kiện",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "我要寄這個包裹到越南。",
+    "exPy": "Wǒ yào jì zhè ge bāoguǒ dào Yuènán.",
+    "chunks": [
+      "我要寄",
+      "這個包裹",
+      "到越南。"
+    ],
+    "exVi": "Tôi muốn gửi bưu kiện này về Việt Nam."
+  },
+  {
+    "id": "A2-390",
+    "level": "A2",
+    "num": 390,
+    "topic": "Chủ đề 23: Ngân hàng, Bưu điện & Giấy tờ",
+    "zh": "居留證",
+    "py": "jūliúzhèng",
+    "pos": "Dt",
+    "vi": "Thẻ cư trú",
+    "lesson": "ZH-L47",
+    "lessonNum": 47,
+    "exZh": "我的居留證下個月到期。",
+    "exPy": "Wǒ de jūliúzhèng xià ge yuè dàoqí.",
+    "chunks": [
+      "我的居留證",
+      "下個月",
+      "到期。"
+    ],
+    "exVi": "Thẻ cư trú của tôi tháng sau hết hạn."
+  },
+  {
+    "id": "A2-391",
+    "level": "A2",
+    "num": 391,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "下載",
+    "py": "xiàzài",
+    "pos": "Đgt",
+    "vi": "Tải xuống",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "這個軟體可以免費下載。",
+    "exPy": "Zhè ge ruǎntǐ kěyǐ miǎnfèi xiàzài.",
+    "chunks": [
+      "這個軟體",
+      "可以",
+      "免費下載。"
+    ],
+    "exVi": "Phần mềm này có thể tải xuống miễn phí."
+  },
+  {
+    "id": "A2-392",
+    "level": "A2",
+    "num": 392,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "上傳",
+    "py": "shàngchuán",
+    "pos": "Đgt",
+    "vi": "Tải lên",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "她上傳了很多旅行照片。",
+    "exPy": "Tā shàngchuán le hěn duō lǚxíng zhàopiàn.",
+    "chunks": [
+      "她上傳了",
+      "很多",
+      "旅行照片。"
+    ],
+    "exVi": "Cô ấy tải lên rất nhiều ảnh du lịch."
+  },
+  {
+    "id": "A2-393",
+    "level": "A2",
+    "num": 393,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "帳號",
+    "py": "zhànghào",
+    "pos": "Dt",
+    "vi": "Tên tài khoản (mạng, app)",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "我忘了我的帳號和密碼。",
+    "exPy": "Wǒ wàng le wǒ de zhànghào hé mìmǎ.",
+    "chunks": [
+      "我忘了",
+      "我的帳號",
+      "和密碼。"
+    ],
+    "exVi": "Tôi quên tên tài khoản và mật khẩu rồi."
+  },
+  {
+    "id": "A2-394",
+    "level": "A2",
+    "num": 394,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "登入",
+    "py": "dēngrù",
+    "pos": "Đgt",
+    "vi": "Đăng nhập",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "請先登入，再選擇課程。",
+    "exPy": "Qǐng xiān dēngrù, zài xuǎnzé kèchéng.",
+    "chunks": [
+      "請先登入，",
+      "再選擇",
+      "課程。"
+    ],
+    "exVi": "Hãy đăng nhập trước rồi chọn khóa học."
+  },
+  {
+    "id": "A2-395",
+    "level": "A2",
+    "num": 395,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "軟體",
+    "py": "ruǎntǐ",
+    "pos": "Dt",
+    "vi": "Phần mềm",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "他用這個軟體學習中文。",
+    "exPy": "Tā yòng zhè ge ruǎntǐ xuéxí Zhōngwén.",
+    "chunks": [
+      "他用這個軟體",
+      "學習",
+      "中文。"
+    ],
+    "exVi": "Anh ấy dùng phần mềm này học tiếng Trung."
+  },
+  {
+    "id": "A2-396",
+    "level": "A2",
+    "num": 396,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "螢幕",
+    "py": "yíngmù",
+    "pos": "Dt",
+    "vi": "Màn hình",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "我的手機螢幕破了。",
+    "exPy": "Wǒ de shǒujī yíngmù pò le.",
+    "chunks": [
+      "我的手機",
+      "螢幕",
+      "破了。"
+    ],
+    "exVi": "Màn hình điện thoại của tôi vỡ rồi."
+  },
+  {
+    "id": "A2-397",
+    "level": "A2",
+    "num": 397,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "充電",
+    "py": "chōngdiàn",
+    "pos": "Đgt",
+    "vi": "Sạc pin",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "手機快沒電了，我要充電。",
+    "exPy": "Shǒujī kuài méi diàn le, wǒ yào chōngdiàn.",
+    "chunks": [
+      "手機快沒電了，",
+      "我要",
+      "充電。"
+    ],
+    "exVi": "Điện thoại sắp hết pin, tôi cần sạc."
+  },
+  {
+    "id": "A2-398",
+    "level": "A2",
+    "num": 398,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "檔案",
+    "py": "dǎng'àn",
+    "pos": "Dt",
+    "vi": "Tệp, hồ sơ (file)",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "請把檔案寄到我的信箱。",
+    "exPy": "Qǐng bǎ dǎng'àn jì dào wǒ de xìnxiāng.",
+    "chunks": [
+      "請把檔案",
+      "寄到",
+      "我的信箱。"
+    ],
+    "exVi": "Hãy gửi tệp vào hòm thư của tôi."
+  },
+  {
+    "id": "A2-399",
+    "level": "A2",
+    "num": 399,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "連線",
+    "py": "liánxiàn",
+    "pos": "Đgt",
+    "vi": "Kết nối mạng",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "這裡的網路常常不能連線。",
+    "exPy": "Zhèlǐ de wǎnglù chángcháng bù néng liánxiàn.",
+    "chunks": [
+      "這裡的網路",
+      "常常",
+      "不能連線。"
+    ],
+    "exVi": "Mạng ở đây thường không kết nối được."
+  },
+  {
+    "id": "A2-400",
+    "level": "A2",
+    "num": 400,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "影片",
+    "py": "yǐngpiàn",
+    "pos": "Dt",
+    "vi": "Video, đoạn phim",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "我每天看影片練習聽力。",
+    "exPy": "Wǒ měitiān kàn yǐngpiàn liànxí tīnglì.",
+    "chunks": [
+      "我每天",
+      "看影片",
+      "練習聽力。"
+    ],
+    "exVi": "Ngày nào tôi cũng xem video để luyện nghe."
+  },
+  {
+    "id": "A2-401",
+    "level": "A2",
+    "num": 401,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "留言",
+    "py": "liúyán",
+    "pos": "Đgt/Dt",
+    "vi": "Để lại lời nhắn, bình luận",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "他不在，你要留言嗎？",
+    "exPy": "Tā bú zài, nǐ yào liúyán ma?",
+    "chunks": [
+      "他不在，",
+      "你要",
+      "留言嗎？"
+    ],
+    "exVi": "Anh ấy không có ở đây, bạn có muốn để lại lời nhắn không?"
+  },
+  {
+    "id": "A2-402",
+    "level": "A2",
+    "num": 402,
+    "topic": "Chủ đề 24: Công nghệ & Mạng xã hội",
+    "zh": "分享",
+    "py": "fēnxiǎng",
+    "pos": "Đgt",
+    "vi": "Chia sẻ",
+    "lesson": "ZH-L48",
+    "lessonNum": 48,
+    "exZh": "謝謝你跟我分享這個故事。",
+    "exPy": "Xièxie nǐ gēn wǒ fēnxiǎng zhè ge gùshì.",
+    "chunks": [
+      "謝謝你",
+      "跟我分享",
+      "這個故事。"
+    ],
+    "exVi": "Cảm ơn bạn đã chia sẻ câu chuyện này với tôi."
+  },
+  {
+    "id": "A2-403",
+    "level": "A2",
+    "num": 403,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "工地",
+    "py": "gōngdì",
+    "pos": "Dt",
+    "vi": "Công trường",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "進工地一定要注意安全。",
+    "exPy": "Jìn gōngdì yídìng yào zhùyì ānquán.",
+    "chunks": [
+      "進工地",
+      "一定要",
+      "注意安全。"
+    ],
+    "exVi": "Vào công trường nhất định phải chú ý an toàn."
+  },
+  {
+    "id": "A2-404",
+    "level": "A2",
+    "num": 404,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "電線",
+    "py": "diànxiàn",
+    "pos": "Dt",
+    "vi": "Dây điện",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "這條電線太舊了，要換新的。",
+    "exPy": "Zhè tiáo diànxiàn tài jiù le, yào huàn xīn de.",
+    "chunks": [
+      "這條電線",
+      "太舊了，",
+      "要換新的。"
+    ],
+    "exVi": "Dây điện này cũ quá rồi, phải thay dây mới."
+  },
+  {
+    "id": "A2-405",
+    "level": "A2",
+    "num": 405,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "電線桿",
+    "py": "diànxiàngān",
+    "pos": "Dt",
+    "vi": "Cột điện",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "路邊有一根電線桿。",
+    "exPy": "Lùbiān yǒu yì gēn diànxiàngān.",
+    "chunks": [
+      "路邊",
+      "有一根",
+      "電線桿。"
+    ],
+    "exVi": "Bên đường có một cột điện."
+  },
+  {
+    "id": "A2-406",
+    "level": "A2",
+    "num": 406,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "變壓器",
+    "py": "biànyāqì",
+    "pos": "Dt",
+    "vi": "Máy biến áp",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "工程師正在檢查變壓器。",
+    "exPy": "Gōngchéngshī zhèngzài jiǎnchá biànyāqì.",
+    "chunks": [
+      "工程師",
+      "正在檢查",
+      "變壓器。"
+    ],
+    "exVi": "Kỹ sư đang kiểm tra máy biến áp."
+  },
+  {
+    "id": "A2-407",
+    "level": "A2",
+    "num": 407,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "停電",
+    "py": "tíngdiàn",
+    "pos": "Đgt",
+    "vi": "Mất điện, cắt điện",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "昨天晚上我們家停電了。",
+    "exPy": "Zuótiān wǎnshàng wǒmen jiā tíngdiàn le.",
+    "chunks": [
+      "昨天晚上",
+      "我們家",
+      "停電了。"
+    ],
+    "exVi": "Tối qua nhà tôi bị mất điện."
+  },
+  {
+    "id": "A2-408",
+    "level": "A2",
+    "num": 408,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "插座",
+    "py": "chāzuò",
+    "pos": "Dt",
+    "vi": "Ổ cắm điện",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "請問，插座在哪裡？",
+    "exPy": "Qǐngwèn, chāzuò zài nǎlǐ?",
+    "chunks": [
+      "請問，",
+      "插座",
+      "在哪裡？"
+    ],
+    "exVi": "Xin hỏi, ổ cắm điện ở đâu?"
+  },
+  {
+    "id": "A2-409",
+    "level": "A2",
+    "num": 409,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "開關",
+    "py": "kāiguān",
+    "pos": "Dt",
+    "vi": "Công tắc",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "電燈的開關在門旁邊。",
+    "exPy": "Diàndēng de kāiguān zài mén pángbiān.",
+    "chunks": [
+      "電燈的開關",
+      "在",
+      "門旁邊。"
+    ],
+    "exVi": "Công tắc đèn ở cạnh cửa."
+  },
+  {
+    "id": "A2-410",
+    "level": "A2",
+    "num": 410,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "路燈",
+    "py": "lùdēng",
+    "pos": "Dt",
+    "vi": "Đèn đường",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "這條街的路燈很亮。",
+    "exPy": "Zhè tiáo jiē de lùdēng hěn liàng.",
+    "chunks": [
+      "這條街的",
+      "路燈",
+      "很亮。"
+    ],
+    "exVi": "Đèn đường của phố này rất sáng."
+  },
+  {
+    "id": "A2-411",
+    "level": "A2",
+    "num": 411,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "安全帽",
+    "py": "ānquánmào",
+    "pos": "Dt",
+    "vi": "Mũ bảo hộ, mũ bảo hiểm",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "騎機車一定要戴安全帽。",
+    "exPy": "Qí jīchē yídìng yào dài ānquánmào.",
+    "chunks": [
+      "騎機車",
+      "一定要戴",
+      "安全帽。"
+    ],
+    "exVi": "Đi xe máy nhất định phải đội mũ bảo hiểm."
+  },
+  {
+    "id": "A2-412",
+    "level": "A2",
+    "num": 412,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "施工",
+    "py": "shīgōng",
+    "pos": "Đgt",
+    "vi": "Thi công",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "前面正在施工，請走另一邊。",
+    "exPy": "Qiánmiàn zhèngzài shīgōng, qǐng zǒu lìng yì biān.",
+    "chunks": [
+      "前面正在施工，",
+      "請走",
+      "另一邊。"
+    ],
+    "exVi": "Phía trước đang thi công, xin đi lối bên kia."
+  },
+  {
+    "id": "A2-413",
+    "level": "A2",
+    "num": 413,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "圖紙",
+    "py": "túzhǐ",
+    "pos": "Dt",
+    "vi": "Bản vẽ",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "開工以前，大家要先看圖紙。",
+    "exPy": "Kāigōng yǐqián, dàjiā yào xiān kàn túzhǐ.",
+    "chunks": [
+      "開工以前，",
+      "大家要先",
+      "看圖紙。"
+    ],
+    "exVi": "Trước khi khởi công, mọi người phải xem bản vẽ trước."
+  },
+  {
+    "id": "A2-414",
+    "level": "A2",
+    "num": 414,
+    "topic": "Chủ đề 25: Công trường & Ngành điện",
+    "zh": "材料",
+    "py": "cáiliào",
+    "pos": "Dt",
+    "vi": "Vật liệu, vật tư",
+    "lesson": "ZH-L49",
+    "lessonNum": 49,
+    "exZh": "這些材料明天會送到。",
+    "exPy": "Zhèxiē cáiliào míngtiān huì sòng dào.",
+    "chunks": [
+      "這些材料",
+      "明天",
+      "會送到。"
+    ],
+    "exVi": "Số vật liệu này ngày mai sẽ được giao đến."
+  },
+  {
+    "id": "A2-415",
+    "level": "A2",
+    "num": 415,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "個性",
+    "py": "gèxìng",
+    "pos": "Dt",
+    "vi": "Tính cách",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "他的個性跟爸爸很像。",
+    "exPy": "Tā de gèxìng gēn bàba hěn xiàng.",
+    "chunks": [
+      "他的個性",
+      "跟爸爸",
+      "很像。"
+    ],
+    "exVi": "Tính cách anh ấy rất giống bố."
+  },
+  {
+    "id": "A2-416",
+    "level": "A2",
+    "num": 416,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "外向",
+    "py": "wàixiàng",
+    "pos": "Tt",
+    "vi": "Hướng ngoại",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "她很外向，喜歡認識新朋友。",
+    "exPy": "Tā hěn wàixiàng, xǐhuān rènshì xīn péngyǒu.",
+    "chunks": [
+      "她很外向，",
+      "喜歡",
+      "認識新朋友。"
+    ],
+    "exVi": "Cô ấy hướng ngoại, thích làm quen bạn mới."
+  },
+  {
+    "id": "A2-417",
+    "level": "A2",
+    "num": 417,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "內向",
+    "py": "nèixiàng",
+    "pos": "Tt",
+    "vi": "Hướng nội",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "我比較內向，不太愛說話。",
+    "exPy": "Wǒ bǐjiào nèixiàng, bú tài ài shuōhuà.",
+    "chunks": [
+      "我比較內向，",
+      "不太",
+      "愛說話。"
+    ],
+    "exVi": "Tôi khá hướng nội, không thích nói nhiều lắm."
+  },
+  {
+    "id": "A2-418",
+    "level": "A2",
+    "num": 418,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "樂觀",
+    "py": "lèguān",
+    "pos": "Tt",
+    "vi": "Lạc quan",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "遇到困難時，他還是很樂觀。",
+    "exPy": "Yùdào kùnnán shí, tā háishì hěn lèguān.",
+    "chunks": [
+      "遇到困難時，",
+      "他還是",
+      "很樂觀。"
+    ],
+    "exVi": "Khi gặp khó khăn, anh ấy vẫn rất lạc quan."
+  },
+  {
+    "id": "A2-419",
+    "level": "A2",
+    "num": 419,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "幽默",
+    "py": "yōumò",
+    "pos": "Tt",
+    "vi": "Hài hước",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "老師很幽默，大家都喜歡他。",
+    "exPy": "Lǎoshī hěn yōumò, dàjiā dōu xǐhuān tā.",
+    "chunks": [
+      "老師很幽默，",
+      "大家都",
+      "喜歡他。"
+    ],
+    "exVi": "Thầy rất hài hước, ai cũng thích thầy."
+  },
+  {
+    "id": "A2-420",
+    "level": "A2",
+    "num": 420,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "誠實",
+    "py": "chéngshí",
+    "pos": "Tt",
+    "vi": "Thành thật",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "做人應該要誠實。",
+    "exPy": "Zuòrén yīnggāi yào chéngshí.",
+    "chunks": [
+      "做人",
+      "應該要",
+      "誠實。"
+    ],
+    "exVi": "Làm người thì nên thành thật."
+  },
+  {
+    "id": "A2-421",
+    "level": "A2",
+    "num": 421,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "耐心",
+    "py": "nàixīn",
+    "pos": "Dt/Tt",
+    "vi": "Kiên nhẫn",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "教小孩需要很多耐心。",
+    "exPy": "Jiāo xiǎohái xūyào hěn duō nàixīn.",
+    "chunks": [
+      "教小孩",
+      "需要",
+      "很多耐心。"
+    ],
+    "exVi": "Dạy trẻ con cần rất nhiều kiên nhẫn."
+  },
+  {
+    "id": "A2-422",
+    "level": "A2",
+    "num": 422,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "勇敢",
+    "py": "yǒnggǎn",
+    "pos": "Tt",
+    "vi": "Dũng cảm",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "那個女孩非常勇敢。",
+    "exPy": "Nà ge nǚhái fēicháng yǒnggǎn.",
+    "chunks": [
+      "那個女孩",
+      "非常",
+      "勇敢。"
+    ],
+    "exVi": "Cô bé đó vô cùng dũng cảm."
+  },
+  {
+    "id": "A2-423",
+    "level": "A2",
+    "num": 423,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "驕傲",
+    "py": "jiāo'ào",
+    "pos": "Tt",
+    "vi": "Tự hào, kiêu ngạo",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "父母為你感到驕傲。",
+    "exPy": "Fùmǔ wèi nǐ gǎndào jiāo'ào.",
+    "chunks": [
+      "父母為你",
+      "感到",
+      "驕傲。"
+    ],
+    "exVi": "Bố mẹ tự hào về con."
+  },
+  {
+    "id": "A2-424",
+    "level": "A2",
+    "num": 424,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "後悔",
+    "py": "hòuhuǐ",
+    "pos": "Đgt",
+    "vi": "Hối hận",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "我很後悔沒有早點學中文。",
+    "exPy": "Wǒ hěn hòuhuǐ méiyǒu zǎodiǎn xué Zhōngwén.",
+    "chunks": [
+      "我很後悔",
+      "沒有早點",
+      "學中文。"
+    ],
+    "exVi": "Tôi rất hối hận vì không học tiếng Trung sớm hơn."
+  },
+  {
+    "id": "A2-425",
+    "level": "A2",
+    "num": 425,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "羨慕",
+    "py": "xiànmù",
+    "pos": "Đgt",
+    "vi": "Ngưỡng mộ, ghen tị (ý tốt)",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "我很羨慕你會說三種語言。",
+    "exPy": "Wǒ hěn xiànmù nǐ huì shuō sān zhǒng yǔyán.",
+    "chunks": [
+      "我很羨慕",
+      "你會說",
+      "三種語言。"
+    ],
+    "exVi": "Tôi rất ngưỡng mộ bạn nói được ba thứ tiếng."
+  },
+  {
+    "id": "A2-426",
+    "level": "A2",
+    "num": 426,
+    "topic": "Chủ đề 26: Tính cách & Cảm xúc",
+    "zh": "失望",
+    "py": "shīwàng",
+    "pos": "Tt",
+    "vi": "Thất vọng",
+    "lesson": "ZH-L50",
+    "lessonNum": 50,
+    "exZh": "聽到這個消息，他非常失望。",
+    "exPy": "Tīngdào zhè ge xiāoxí, tā fēicháng shīwàng.",
+    "chunks": [
+      "聽到這個消息，",
+      "他非常",
+      "失望。"
+    ],
+    "exVi": "Nghe tin này, anh ấy vô cùng thất vọng."
   }
 ];
 window.APP_GRAMMAR = [
